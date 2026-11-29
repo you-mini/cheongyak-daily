@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-29 11:24 KST",
+ "updated_at": "2026-11-30 03:09 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 197,
+ "count": 199,
  "items": [
   {
    "pblancNo": "2026950087",
@@ -14858,6 +14858,122 @@
     "최초 분양가 재공급",
     "수도권",
     "소량 공급"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026940266",
+   "houseManageNo": "2026940266",
+   "houseSecd": "11",
+   "region": "경기",
+   "supply_kind": "임의공급",
+   "name": "금정역 개성로니엘(5차)",
+   "builder": "한국자산신탁(주)",
+   "notice_date": "2026-11-30",
+   "apply_period": "2026-12-02 ~ 2026-12-04",
+   "announce_date": "2026-12-09",
+   "phone": "",
+   "apply_start": "2026-12-02",
+   "apply_end": "2026-12-04",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940266&pblancNo=2026940266&houseSecd=11",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 군포시 금정동 77-4번지 일원",
+   "total_units_text": "52세대",
+   "total_units": 52,
+   "contract_period": "2026-12-16 ~ 2026-12-16",
+   "homepage": "",
+   "move_in": "2026.12",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-02 ~ 2026-12-04"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "072.2757",
+     "price": 71185,
+     "total": 25,
+     "price_per_pyeong": 3256
+    },
+    {
+     "type": "081.0413",
+     "price": 71185,
+     "total": 27,
+     "price_per_pyeong": 2904
+    }
+   ],
+   "prices": {
+    "072.2757": 71185,
+    "081.0413": 71185
+   },
+   "price_min": 71185,
+   "price_max": 71185,
+   "hogangnono_id": "gred0",
+   "hogangnono_name": "금정역개성로니엘",
+   "lat": 37.3680744692115,
+   "lon": 126.944475879941,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026940267",
+   "houseManageNo": "2026940267",
+   "houseSecd": "11",
+   "region": "대구",
+   "supply_kind": "임의공급",
+   "name": "달서자이 제니크",
+   "builder": "교보자산신탁(주)",
+   "notice_date": "2026-11-30",
+   "apply_period": "2026-12-02 ~ 2026-12-02",
+   "announce_date": "2026-12-07",
+   "phone": "",
+   "apply_start": "2026-12-02",
+   "apply_end": "2026-12-02",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940267&pblancNo=2026940267&houseSecd=11",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "대구광역시 달서구 본리동 661-9번지 일원",
+   "total_units_text": "10세대",
+   "total_units": 10,
+   "contract_period": "2026-12-08 ~ 2026-12-08",
+   "homepage": "",
+   "move_in": "2027.02",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-02 ~ 2026-12-02"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.8664B",
+     "price": 59730,
+     "total": 10,
+     "price_per_pyeong": 2327
+    }
+   ],
+   "prices": {
+    "084.8664B": 59730
+   },
+   "price_min": 59730,
+   "price_max": 59730,
+   "hogangnono_id": "gS9a6",
+   "hogangnono_name": "달서자이제니크",
+   "lat": 35.8376596887752,
+   "lon": 128.533076619836,
+   "score": 40,
+   "tags": [
+    "무순위·잔여세대"
    ],
    "status": "upcoming"
   },
