@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-11-30 03:09 KST",
+ "updated_at": "2026-11-30 11:50 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 199,
+ "count": 194,
  "items": [
   {
    "pblancNo": "2026950087",
@@ -56,87 +56,6 @@
    "tags": [
     "수도권"
    ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000466",
-   "houseManageNo": "2026000466",
-   "houseSecd": "",
-   "region": "전남",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "진도 승원팰리체 더 테라스",
-   "builder": "승원건영 주식회사",
-   "phone": "1644-4448",
-   "notice_date": "2026-10-08",
-   "apply_period": "2026-10-13 ~ 2026-10-15",
-   "announce_date": "2026-10-21",
-   "apply_start": "2026-10-13",
-   "apply_end": "2026-10-15",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000466&pblancNo=2026000466",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "전남광주통합특별시 진도군 진도읍 교동리 618번지 일원",
-   "total_units_text": "58세대",
-   "total_units": 58,
-   "contract_period": "2026-11-02 ~ 2026-11-04",
-   "homepage": "https://진도승원팰리체.com",
-   "move_in": "2028.09",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-10-13",
-      "2026-10-13"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-10-14",
-      "2026-10-14"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-10-15",
-      "2026-10-15"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.8714A",
-     "area": 111.603,
-     "general": 24,
-     "special": 23,
-     "total": 47,
-     "price": 37800,
-     "price_per_pyeong": 1472
-    },
-    {
-     "type": "084.9376B",
-     "area": 113.428,
-     "general": 6,
-     "special": 5,
-     "total": 11,
-     "price": 37800,
-     "price_per_pyeong": 1471
-    }
-   ],
-   "prices": {
-    "084.8714A": 37800,
-    "084.9376B": 37800
-   },
-   "price_min": 37800,
-   "price_max": 37800,
-   "hogangnono_id": "gWT61",
-   "hogangnono_name": "진도승원팰리체더테라스",
-   "lat": 34.4854649,
-   "lon": 126.2556114,
-   "score": 0,
-   "tags": [],
    "status": "closed"
   },
   {
@@ -208,61 +127,6 @@
    "hogangnono_name": "고덕신도시아테라",
    "lat": 37.0541628,
    "lon": 127.018291,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940221",
-   "houseManageNo": "2026940221",
-   "houseSecd": "11",
-   "region": "경기",
-   "supply_kind": "임의공급",
-   "name": "풍무역세권 수자인 그라센트 2차(4차)",
-   "builder": "주식회사비에스한양,주식회사비에스산업",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-14 ~ 2026-10-15",
-   "announce_date": "2026-10-20",
-   "phone": "",
-   "apply_start": "2026-10-14",
-   "apply_end": "2026-10-15",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940221&pblancNo=2026940221&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
-   "total_units_text": "6세대",
-   "total_units": 6,
-   "contract_period": "2026-10-22 ~ 2026-10-22",
-   "homepage": "",
-   "move_in": "2029.01",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-14 ~ 2026-10-15"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "105.2083",
-     "price": 82530,
-     "total": 6,
-     "price_per_pyeong": 2593
-    }
-   ],
-   "prices": {
-    "105.2083": 82530
-   },
-   "price_min": 82530,
-   "price_max": 82530,
-   "hogangnono_id": "gJ829",
-   "hogangnono_name": "풍무역세권수자인그라센트2차",
-   "lat": 37.6196353600987,
-   "lon": 126.726463585304,
    "score": 50,
    "tags": [
     "무순위·잔여세대",
@@ -865,93 +729,6 @@
    "score": 40,
    "tags": [
     "무순위·잔여세대"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026820010",
-   "houseManageNo": "2026820010",
-   "houseSecd": "",
-   "region": "인천",
-   "house_kind": "국민",
-   "sale_kind": "분양주택",
-   "name": "인천계양 A17블록 신혼희망타운(공공분양)(본청약)",
-   "builder": "(주)케이씨씨건설",
-   "phone": "032-565-4777",
-   "notice_date": "2026-09-30",
-   "apply_period": "2026-10-19 ~ 2026-10-27",
-   "announce_date": "2026-11-05",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-27",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026820010&pblancNo=2026820010",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "인천광역시 계양구 귤현동, 동양동, 박촌동, 병방동, 상야동, 경기도 부천시 대장동, 서울특별시 강서구 오곡동 일원 인천계양 테크노밸리 공공주택지구 내 A17블록",
-   "total_units_text": "309세대",
-   "total_units": 309,
-   "contract_period": "2027-02-23 ~ 2027-02-26",
-   "homepage": "https://apply.lh.or.kr",
-   "move_in": "2029.11",
-   "schedule": [
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-10-19~2026-10-22",
-      "2026-10-19~2026-10-22"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-10-23~2026-10-27",
-      "2026-10-23~2026-10-27"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "055.9000A",
-     "area": 79.1587,
-     "general": 0,
-     "special": 78,
-     "total": 78,
-     "price": 50844,
-     "price_per_pyeong": 3007
-    },
-    {
-     "type": "055.8800B",
-     "area": 79.1304,
-     "general": 0,
-     "special": 56,
-     "total": 56,
-     "price": 50826,
-     "price_per_pyeong": 3007
-    },
-    {
-     "type": "055.7600C",
-     "area": 78.9605,
-     "general": 0,
-     "special": 42,
-     "total": 42,
-     "price": 50717,
-     "price_per_pyeong": 3007
-    }
-   ],
-   "prices": {
-    "055.9000A": 50844,
-    "055.8800B": 50826,
-    "055.7600C": 50717
-   },
-   "price_min": 50717,
-   "price_max": 50844,
-   "hogangnono_id": "fmuca",
-   "hogangnono_name": "인천계양A17블록신혼희망타운",
-   "lat": 37.5446238,
-   "lon": 126.755094,
-   "score": 30,
-   "tags": [
-    "수도권",
-    "공공분양"
    ],
    "status": "closed"
   },
@@ -1826,127 +1603,6 @@
    "status": "closed"
   },
   {
-   "pblancNo": "2026000267",
-   "houseManageNo": "2026000267",
-   "houseSecd": "",
-   "region": "충남",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "아산 그랑시티필하우스",
-   "builder": "한성건설(주)",
-   "phone": "1551-2011",
-   "notice_date": "2026-10-08",
-   "apply_period": "2026-10-19 ~ 2026-10-21",
-   "announce_date": "2026-10-27",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-21",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000267&pblancNo=2026000267",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "충청남도 아산시 배방읍 휴대리 143번지 일원 (휴대지구 도시개발사업구역 내 공동주택 1블럭)",
-   "total_units_text": "1380세대",
-   "total_units": 1380,
-   "contract_period": "2026-11-09 ~ 2026-11-11",
-   "homepage": "https://www.천안아산역그랑시티필하우스.com/",
-   "move_in": "2029.08",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-10-19",
-      "2026-10-19"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-10-20",
-      "2026-10-20"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-10-21",
-      "2026-10-21"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.7493A",
-     "area": 113.7053,
-     "general": 249,
-     "special": 309,
-     "total": 558,
-     "price": 48060,
-     "price_per_pyeong": 1875
-    },
-    {
-     "type": "084.9394B",
-     "area": 112.1241,
-     "general": 111,
-     "special": 133,
-     "total": 244,
-     "price": 48290,
-     "price_per_pyeong": 1879
-    },
-    {
-     "type": "084.8936C",
-     "area": 115.4173,
-     "general": 111,
-     "special": 132,
-     "total": 243,
-     "price": 47840,
-     "price_per_pyeong": 1863
-    },
-    {
-     "type": "084.9855D",
-     "area": 115.7507,
-     "general": 108,
-     "special": 129,
-     "total": 237,
-     "price": 47930,
-     "price_per_pyeong": 1864
-    },
-    {
-     "type": "103.9572A",
-     "area": 137.713,
-     "general": 44,
-     "special": 7,
-     "total": 51,
-     "price": 62230,
-     "price_per_pyeong": 1979
-    },
-    {
-     "type": "103.9213B",
-     "area": 135.3774,
-     "general": 41,
-     "special": 6,
-     "total": 47,
-     "price": 62440,
-     "price_per_pyeong": 1986
-    }
-   ],
-   "prices": {
-    "084.7493A": 48060,
-    "084.9394B": 48290,
-    "084.8936C": 47840,
-    "084.9855D": 47930,
-    "103.9572A": 62230,
-    "103.9213B": 62440
-   },
-   "price_min": 47840,
-   "price_max": 62440,
-   "hogangnono_id": "gR477",
-   "hogangnono_name": "천안아산역그랑시티필하우스1BL",
-   "lat": 36.7785118,
-   "lon": 127.1160342,
-   "score": 0,
-   "tags": [],
-   "status": "closed"
-  },
-  {
    "pblancNo": "2026850051",
    "houseManageNo": "2026850051",
    "houseSecd": "03",
@@ -2377,99 +2033,6 @@
    "tags": [
     "무순위·잔여세대",
     "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000402",
-   "houseManageNo": "2026000402",
-   "houseSecd": "",
-   "region": "전북",
-   "house_kind": "국민",
-   "sale_kind": "분양전환 가능임대",
-   "name": "익산 부송에코르 10년 공공임대주택",
-   "builder": "(주)부강건설",
-   "phone": "063-836-3620",
-   "notice_date": "2026-10-08",
-   "apply_period": "2026-10-22 ~ 2026-10-26",
-   "announce_date": "2026-10-30",
-   "apply_start": "2026-10-22",
-   "apply_end": "2026-10-26",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000402&pblancNo=2026000402",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "전북특별자치도 익산시 부송동 1421(익산 부송4지구 A블록)",
-   "total_units_text": "300세대",
-   "total_units": 300,
-   "contract_period": "2027-01-04 ~ 2027-01-06",
-   "homepage": "https://www.jbdc.co.kr",
-   "move_in": "2027.04",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-10-22",
-      "2026-10-22"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-10-23",
-      "2026-10-23"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-10-26",
-      "2026-10-26"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "059.9288A",
-     "area": 84.1857,
-     "general": 17,
-     "special": 66,
-     "total": 83,
-     "price": 7200,
-     "price_per_pyeong": 397
-    },
-    {
-     "type": "059.3359B",
-     "area": 83.9663,
-     "general": 15,
-     "special": 60,
-     "total": 75,
-     "price": 7200,
-     "price_per_pyeong": 401
-    },
-    {
-     "type": "059.9793C",
-     "area": 84.5018,
-     "general": 28,
-     "special": 114,
-     "total": 142,
-     "price": 7200,
-     "price_per_pyeong": 397
-    }
-   ],
-   "prices": {
-    "059.9288A": 7200,
-    "059.3359B": 7200,
-    "059.9793C": 7200
-   },
-   "price_min": 7200,
-   "price_max": 7200,
-   "hogangnono_id": "7Eoce",
-   "hogangnono_name": "부송에스파크",
-   "lat": 35.9569115,
-   "lon": 126.9966011,
-   "score": 0,
-   "tags": [
-    "공공분양"
    ],
    "status": "closed"
   },
@@ -13153,7 +12716,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910303",
@@ -13209,7 +12772,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910305",
@@ -13261,7 +12824,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910304",
@@ -13328,7 +12891,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910289",
@@ -13386,7 +12949,7 @@
    "tags": [
     "무순위·잔여세대"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000575",
@@ -13483,7 +13046,7 @@
     "수도권",
     "공공분양"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910294",
@@ -13545,7 +13108,7 @@
    "tags": [
     "무순위·잔여세대"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000591",
@@ -13678,7 +13241,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000585",
@@ -13771,7 +13334,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000598",
@@ -13864,7 +13427,7 @@
    "tags": [
     "공공분양"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000597",
@@ -13967,7 +13530,7 @@
    "tags": [
     "공공분양"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000510",
@@ -14068,7 +13631,7 @@
    "lon": 129.084093,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000596",
@@ -14159,7 +13722,7 @@
    "lon": 126.697548,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000590",
@@ -14300,7 +13863,7 @@
    "lon": 127.6996791,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000521",
@@ -14401,7 +13964,7 @@
    "lon": 127.1409986,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026850058",
@@ -14461,7 +14024,7 @@
    "lon": 128.884962,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026850057",
@@ -14548,7 +14111,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910311",
