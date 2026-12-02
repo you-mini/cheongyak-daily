@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-02 16:13 KST",
+ "updated_at": "2026-12-03 01:56 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 189,
+ "count": 195,
  "items": [
   {
    "pblancNo": "2026950087",
@@ -219,6 +219,159 @@
    "score": 40,
    "tags": [
     "무순위·잔여세대"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026000458",
+   "houseManageNo": "2026000458",
+   "houseSecd": "",
+   "region": "인천",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "산곡역자이힐스테이트앤하늘채",
+   "builder": "지에스건설(주), 현대건설(주), 코오롱글로벌(주)",
+   "phone": "1833-2563",
+   "notice_date": "2026-10-08",
+   "apply_period": "2026-10-19 ~ 2026-10-21",
+   "announce_date": "2026-10-27",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-21",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000458&pblancNo=2026000458",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "인천광역시 부평구 산곡동 10번지 일원(산곡6 주택재개발정비사업)",
+   "total_units_text": "1289세대",
+   "total_units": 1289,
+   "contract_period": "2026-11-09 ~ 2026-11-11",
+   "homepage": "https://www.xi.co.kr/sangokxi",
+   "move_in": "2029.12",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-10-19",
+      "2026-10-19"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-10-20",
+      "2026-10-20"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-10-21",
+      "2026-10-21"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "050.2600A",
+     "area": 68.27,
+     "general": 54,
+     "special": 58,
+     "total": 112,
+     "price": 55600,
+     "price_per_pyeong": 3657
+    },
+    {
+     "type": "050.2600B",
+     "area": 68.26,
+     "general": 22,
+     "special": 22,
+     "total": 44,
+     "price": 56000,
+     "price_per_pyeong": 3683
+    },
+    {
+     "type": "059.9500A",
+     "area": 81.39,
+     "general": 140,
+     "special": 167,
+     "total": 307,
+     "price": 74600,
+     "price_per_pyeong": 4114
+    },
+    {
+     "type": "059.9900B",
+     "area": 81.65,
+     "general": 153,
+     "special": 181,
+     "total": 334,
+     "price": 78000,
+     "price_per_pyeong": 4298
+    },
+    {
+     "type": "059.9300C",
+     "area": 82.07,
+     "general": 99,
+     "special": 114,
+     "total": 213,
+     "price": 73400,
+     "price_per_pyeong": 4049
+    },
+    {
+     "type": "075.5600A",
+     "area": 102.36,
+     "general": 66,
+     "special": 70,
+     "total": 136,
+     "price": 91000,
+     "price_per_pyeong": 3981
+    },
+    {
+     "type": "075.6200B",
+     "area": 101.54,
+     "general": 29,
+     "special": 31,
+     "total": 60,
+     "price": 93000,
+     "price_per_pyeong": 4066
+    },
+    {
+     "type": "084.9200A",
+     "area": 114.73,
+     "general": 11,
+     "special": 9,
+     "total": 20,
+     "price": 94100,
+     "price_per_pyeong": 3663
+    },
+    {
+     "type": "084.9800B",
+     "area": 113.71,
+     "general": 30,
+     "special": 33,
+     "total": 63,
+     "price": 103200,
+     "price_per_pyeong": 4015
+    }
+   ],
+   "prices": {
+    "050.2600A": 55600,
+    "050.2600B": 56000,
+    "059.9500A": 74600,
+    "059.9900B": 78000,
+    "059.9300C": 73400,
+    "075.5600A": 91000,
+    "075.6200B": 93000,
+    "084.9200A": 94100,
+    "084.9800B": 103200
+   },
+   "price_min": 55600,
+   "price_max": 103200,
+   "hogangnono_id": "faQec",
+   "hogangnono_name": "산곡역자이힐스테이트&하늘채",
+   "lat": 37.510015,
+   "lon": 126.701601,
+   "score": 20,
+   "tags": [
+    "수도권"
    ],
    "status": "closed"
   },
@@ -940,6 +1093,127 @@
    "status": "closed"
   },
   {
+   "pblancNo": "2026000267",
+   "houseManageNo": "2026000267",
+   "houseSecd": "",
+   "region": "충남",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "아산 그랑시티필하우스",
+   "builder": "한성건설(주)",
+   "phone": "1551-2011",
+   "notice_date": "2026-10-08",
+   "apply_period": "2026-10-19 ~ 2026-10-21",
+   "announce_date": "2026-10-27",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-21",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000267&pblancNo=2026000267",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "충청남도 아산시 배방읍 휴대리 143번지 일원 (휴대지구 도시개발사업구역 내 공동주택 1블럭)",
+   "total_units_text": "1380세대",
+   "total_units": 1380,
+   "contract_period": "2026-11-09 ~ 2026-11-11",
+   "homepage": "https://www.천안아산역그랑시티필하우스.com/",
+   "move_in": "2029.08",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-10-19",
+      "2026-10-19"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-10-20",
+      "2026-10-20"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-10-21",
+      "2026-10-21"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.7493A",
+     "area": 113.7053,
+     "general": 249,
+     "special": 309,
+     "total": 558,
+     "price": 48060,
+     "price_per_pyeong": 1875
+    },
+    {
+     "type": "084.9394B",
+     "area": 112.1241,
+     "general": 111,
+     "special": 133,
+     "total": 244,
+     "price": 48290,
+     "price_per_pyeong": 1879
+    },
+    {
+     "type": "084.8936C",
+     "area": 115.4173,
+     "general": 111,
+     "special": 132,
+     "total": 243,
+     "price": 47840,
+     "price_per_pyeong": 1863
+    },
+    {
+     "type": "084.9855D",
+     "area": 115.7507,
+     "general": 108,
+     "special": 129,
+     "total": 237,
+     "price": 47930,
+     "price_per_pyeong": 1864
+    },
+    {
+     "type": "103.9572A",
+     "area": 137.713,
+     "general": 44,
+     "special": 7,
+     "total": 51,
+     "price": 62230,
+     "price_per_pyeong": 1979
+    },
+    {
+     "type": "103.9213B",
+     "area": 135.3774,
+     "general": 41,
+     "special": 6,
+     "total": 47,
+     "price": 62440,
+     "price_per_pyeong": 1986
+    }
+   ],
+   "prices": {
+    "084.7493A": 48060,
+    "084.9394B": 48290,
+    "084.8936C": 47840,
+    "084.9855D": 47930,
+    "103.9572A": 62230,
+    "103.9213B": 62440
+   },
+   "price_min": 47840,
+   "price_max": 62440,
+   "hogangnono_id": "gR477",
+   "hogangnono_name": "천안아산역아산그랑시티필하우스",
+   "lat": 36.778446538998,
+   "lon": 127.115808484941,
+   "score": 0,
+   "tags": [],
+   "status": "closed"
+  },
+  {
    "pblancNo": "2026850051",
    "houseManageNo": "2026850051",
    "houseSecd": "03",
@@ -1370,6 +1644,99 @@
    "tags": [
     "무순위·잔여세대",
     "수도권"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026000402",
+   "houseManageNo": "2026000402",
+   "houseSecd": "",
+   "region": "전북",
+   "house_kind": "국민",
+   "sale_kind": "분양전환 가능임대",
+   "name": "익산 부송에코르 10년 공공임대주택",
+   "builder": "(주)부강건설",
+   "phone": "063-836-3620",
+   "notice_date": "2026-10-08",
+   "apply_period": "2026-10-22 ~ 2026-10-26",
+   "announce_date": "2026-10-30",
+   "apply_start": "2026-10-22",
+   "apply_end": "2026-10-26",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000402&pblancNo=2026000402",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "전북특별자치도 익산시 부송동 1421(익산 부송4지구 A블록)",
+   "total_units_text": "300세대",
+   "total_units": 300,
+   "contract_period": "2027-01-04 ~ 2027-01-06",
+   "homepage": "https://www.jbdc.co.kr",
+   "move_in": "2027.04",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-10-22",
+      "2026-10-22"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-10-23",
+      "2026-10-23"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-10-26",
+      "2026-10-26"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9288A",
+     "area": 84.1857,
+     "general": 17,
+     "special": 66,
+     "total": 83,
+     "price": 7200,
+     "price_per_pyeong": 397
+    },
+    {
+     "type": "059.3359B",
+     "area": 83.9663,
+     "general": 15,
+     "special": 60,
+     "total": 75,
+     "price": 7200,
+     "price_per_pyeong": 401
+    },
+    {
+     "type": "059.9793C",
+     "area": 84.5018,
+     "general": 28,
+     "special": 114,
+     "total": 142,
+     "price": 7200,
+     "price_per_pyeong": 397
+    }
+   ],
+   "prices": {
+    "059.9288A": 7200,
+    "059.3359B": 7200,
+    "059.9793C": 7200
+   },
+   "price_min": 7200,
+   "price_max": 7200,
+   "hogangnono_id": "7Eoce",
+   "hogangnono_name": "부송에스파크",
+   "lat": 35.9569115,
+   "lon": 126.9966011,
+   "score": 0,
+   "tags": [
+    "공공분양"
    ],
    "status": "closed"
   },
@@ -15391,6 +15758,312 @@
    "score": 50,
    "tags": [
     "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026950101",
+   "houseManageNo": "2026950101",
+   "houseSecd": "02",
+   "region": "경기",
+   "house_kind": "오피스텔",
+   "name": "에르노 플레이스 위례",
+   "builder": "주식회사 리원개발",
+   "phone": "1555-3600",
+   "notice_date": "2026-12-03",
+   "apply_period": "2026-12-09 ~ 2026-12-10",
+   "announce_date": "2026-12-15",
+   "apply_start": "2026-12-09",
+   "apply_end": "2026-12-10",
+   "category": "other",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950101&pblancNo=2026950101&houseSecd=02",
+   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
+   "address": "경기도 성남시 수정구 복정1 공공주택지구 업무1-2BL(복정동 195, 196, 197번지 일원)",
+   "total_units_text": "142세대",
+   "total_units": 142,
+   "contract_period": "2026-12-16 ~ 2026-12-17",
+   "homepage": "https://에르노플레이스위례.kr",
+   "move_in": "2030.01",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-09 ~ 2026-12-10"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "84OA",
+     "area": 84.73,
+     "total": 56,
+     "price": 132200,
+     "price_per_pyeong": 5158
+    },
+    {
+     "type": "84OA1",
+     "area": 84.73,
+     "total": 26,
+     "price": 132200,
+     "price_per_pyeong": 5158
+    },
+    {
+     "type": "84OB",
+     "area": 84.97,
+     "total": 56,
+     "price": 132500,
+     "price_per_pyeong": 5155
+    },
+    {
+     "type": "84OPA",
+     "area": 84.95,
+     "total": 2,
+     "price": 139100,
+     "price_per_pyeong": 5413
+    },
+    {
+     "type": "84OPB",
+     "area": 84.93,
+     "total": 2,
+     "price": 139100,
+     "price_per_pyeong": 5414
+    }
+   ],
+   "prices": {
+    "84OA": 132200,
+    "84OA1": 132200,
+    "84OB": 132500,
+    "84OPA": 139100,
+    "84OPB": 139100
+   },
+   "price_min": 132200,
+   "price_max": 139100,
+   "hogangnono_id": "h1K5e",
+   "hogangnono_name": "에르노플레이스위례",
+   "lat": 37.4652847,
+   "lon": 127.1349903,
+   "score": 10,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000547",
+   "houseManageNo": "2026000547",
+   "houseSecd": "",
+   "region": "서울",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "서초 롯데캐슬 아트팰리스",
+   "builder": "롯데건설(주)",
+   "phone": "1551-8567",
+   "notice_date": "2026-12-03",
+   "apply_period": "2026-12-14 ~ 2026-12-17",
+   "announce_date": "2026-12-23",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-17",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000547&pblancNo=2026000547",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 서초구 서초동 1448번지",
+   "total_units_text": "146세대",
+   "total_units": 146,
+   "contract_period": "2027-01-04 ~ 2027-01-06",
+   "homepage": "https://www.lottecastle.co.kr",
+   "move_in": "2027.02",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-14",
+      "2026-12-14"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-15",
+      "2026-12-16"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-17",
+      "2026-12-17"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "035.3230",
+     "area": 61.1484,
+     "general": 16,
+     "special": 8,
+     "total": 24,
+     "price": 88350,
+     "price_per_pyeong": 8268
+    },
+    {
+     "type": "037.9190A",
+     "area": 66.2614,
+     "general": 16,
+     "special": 8,
+     "total": 24,
+     "price": 101820,
+     "price_per_pyeong": 8877
+    },
+    {
+     "type": "037.8344B",
+     "area": 65.7102,
+     "general": 19,
+     "special": 12,
+     "total": 31,
+     "price": 101970,
+     "price_per_pyeong": 8910
+    },
+    {
+     "type": "037.6645C",
+     "area": 65.0711,
+     "general": 14,
+     "special": 8,
+     "total": 22,
+     "price": 100480,
+     "price_per_pyeong": 8819
+    },
+    {
+     "type": "039.9628B",
+     "area": 68.4173,
+     "general": 18,
+     "special": 13,
+     "total": 31,
+     "price": 109260,
+     "price_per_pyeong": 9038
+    },
+    {
+     "type": "046.7159",
+     "area": 80.2139,
+     "general": 9,
+     "special": 5,
+     "total": 14,
+     "price": 117340,
+     "price_per_pyeong": 8303
+    }
+   ],
+   "prices": {
+    "035.3230": 88350,
+    "037.9190A": 101820,
+    "037.8344B": 101970,
+    "037.6645C": 100480,
+    "039.9628B": 109260,
+    "046.7159": 117340
+   },
+   "price_min": 88350,
+   "price_max": 117340,
+   "hogangnono_id": "h0X4a",
+   "hogangnono_name": "서초롯데캐슬아트팰리스",
+   "lat": 37.4824586,
+   "lon": 127.0172536,
+   "score": 30,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000619",
+   "houseManageNo": "2026000619",
+   "houseSecd": "",
+   "region": "경기",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "용인 양지 서희스타힐스 하이뷰(조합원취소분)(2회차)",
+   "builder": "(주)서희건설",
+   "phone": "1544-7885",
+   "notice_date": "2026-12-03",
+   "apply_period": "2026-12-14 ~ 2026-12-15",
+   "announce_date": "2026-12-21",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-15",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000619&pblancNo=2026000619",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 용인시 처인구 양지읍 양지리 산105-8번지 일원",
+   "total_units_text": "5세대",
+   "total_units": 5,
+   "contract_period": "2027-01-04 ~ 2027-01-06",
+   "homepage": "https://www.starhills-yg.co.kr",
+   "move_in": "2030.09",
+   "schedule": [
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-14",
+      "2026-12-14"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-15",
+      "2026-12-15"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9671A",
+     "area": 82.4639,
+     "general": 2,
+     "special": 0,
+     "total": 2,
+     "price": 43100,
+     "price_per_pyeong": 2376
+    },
+    {
+     "type": "059.9960B",
+     "area": 83.0805,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 41900,
+     "price_per_pyeong": 2309
+    },
+    {
+     "type": "069.9865A",
+     "area": 95.6338,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 47000,
+     "price_per_pyeong": 2220
+    },
+    {
+     "type": "084.9999A",
+     "area": 115.7877,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 56200,
+     "price_per_pyeong": 2186
+    }
+   ],
+   "prices": {
+    "059.9671A": 43100,
+    "059.9960B": 41900,
+    "069.9865A": 47000,
+    "084.9999A": 56200
+   },
+   "price_min": 41900,
+   "price_max": 56200,
+   "hogangnono_id": "gsv5a",
+   "hogangnono_name": "용인양지서희스타힐스하이뷰",
+   "lat": 37.2373834,
+   "lon": 127.280083,
+   "score": 20,
+   "tags": [
     "수도권"
    ],
    "status": "upcoming"
