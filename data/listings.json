@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-03 21:00 KST",
+ "updated_at": "2026-12-04 06:05 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 195,
+ "count": 205,
  "items": [
   {
    "pblancNo": "2026950087",
@@ -54,6 +54,82 @@
    "lon": 126.8997765,
    "score": 20,
    "tags": [
+    "수도권"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026940218",
+   "houseManageNo": "2026940218",
+   "houseSecd": "11",
+   "region": "경기",
+   "supply_kind": "임의공급",
+   "name": "고덕신도시 아테라 A-63블록 공공분양주택(2차)",
+   "builder": "한국토지주택공사 경기남부지역본부",
+   "notice_date": "2026-10-12",
+   "apply_period": "2026-10-14 ~ 2026-10-20",
+   "announce_date": "2026-10-23",
+   "phone": "",
+   "apply_start": "2026-10-14",
+   "apply_end": "2026-10-20",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940218&pblancNo=2026940218&houseSecd=11",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 평택시 고덕동, 고덕면 일원(평택고덕국제화계획지구 내 A-63BL)",
+   "total_units_text": "39세대",
+   "total_units": 39,
+   "contract_period": "2026-10-24 ~ 2026-10-24",
+   "homepage": "",
+   "move_in": "2028.10",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-10-14 ~ 2026-10-20"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "074.5900A",
+     "price": 47552,
+     "total": 10,
+     "price_per_pyeong": 2107
+    },
+    {
+     "type": "074.7200B",
+     "price": 47635,
+     "total": 4,
+     "price_per_pyeong": 2107
+    },
+    {
+     "type": "084.5600A",
+     "price": 53908,
+     "total": 10,
+     "price_per_pyeong": 2107
+    },
+    {
+     "type": "084.5600B",
+     "price": 53908,
+     "total": 15,
+     "price_per_pyeong": 2107
+    }
+   ],
+   "prices": {
+    "074.5900A": 47552,
+    "074.7200B": 47635,
+    "084.5600A": 53908,
+    "084.5600B": 53908
+   },
+   "price_min": 47552,
+   "price_max": 53908,
+   "hogangnono_id": "gLZa7",
+   "hogangnono_name": "고덕신도시아테라",
+   "lat": 37.0541628,
+   "lon": 127.018291,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
     "수도권"
    ],
    "status": "closed"
@@ -165,6 +241,278 @@
    "tags": [
     "무순위·잔여세대",
     "수도권"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026910262",
+   "houseManageNo": "2026910262",
+   "houseSecd": "04",
+   "region": "경기",
+   "supply_kind": "무순위(사후)",
+   "name": "화성 송산 동원로얄듀크 포레(2차)",
+   "builder": "코리아신탁(주)",
+   "notice_date": "2026-10-14",
+   "apply_period": "2026-10-19 ~ 2026-10-19",
+   "announce_date": "2026-10-22",
+   "phone": "",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-19",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910262&pblancNo=2026910262&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 화성시 병점구 화산로 9",
+   "total_units_text": "5세대",
+   "total_units": 5,
+   "contract_period": "2026-10-26 ~ 2026-10-26",
+   "homepage": "",
+   "move_in": "2026.11",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-10-19 ~ 2026-10-19"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9631A",
+     "total": 2
+    },
+    {
+     "type": "084.5993C",
+     "total": 1
+    },
+    {
+     "type": "090.9392",
+     "total": 1
+    },
+    {
+     "type": "123.0091",
+     "total": 1
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "emQa0",
+   "hogangnono_name": "화성송산동원로얄듀크파크",
+   "lat": 37.2075922,
+   "lon": 127.009699,
+   "score": 55,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권",
+    "소량 공급"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026910259",
+   "houseManageNo": "2026910259",
+   "houseSecd": "04",
+   "region": "인천",
+   "supply_kind": "무순위(사후)",
+   "name": "시티오씨엘 9단지 오션파크뷰",
+   "builder": "코리아신탁(주)",
+   "notice_date": "2026-10-12",
+   "apply_period": "2026-10-19 ~ 2026-10-19",
+   "announce_date": "2026-10-22",
+   "phone": "",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-19",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910259&pblancNo=2026910259&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "인천광역시 미추홀구 학익동 인천 용현·학익 1블록 도시개발구역 공동3BL",
+   "total_units_text": "68세대",
+   "total_units": 68,
+   "contract_period": "2026-10-23 ~ 2026-10-23",
+   "homepage": "",
+   "move_in": "2030.04",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-10-19 ~ 2026-10-19"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "075.9096",
+     "total": 68
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gNzb9",
+   "hogangnono_name": "시티오씨엘9단지오션파크뷰",
+   "lat": 37.4385046009576,
+   "lon": 126.638619554675,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026910260",
+   "houseManageNo": "2026910260",
+   "houseSecd": "04",
+   "region": "경기",
+   "supply_kind": "무순위(사후)",
+   "name": "의왕역 한신더휴",
+   "builder": "우성4차아파트 및 주변가로주택정비사업조합",
+   "notice_date": "2026-10-12",
+   "apply_period": "2026-10-19 ~ 2026-10-19",
+   "announce_date": "2026-10-23",
+   "phone": "",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-19",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910260&pblancNo=2026910260&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 의왕시 삼동 244-1번지 일원",
+   "total_units_text": "8세대",
+   "total_units": 8,
+   "contract_period": "2026-10-29 ~ 2026-10-29",
+   "homepage": "",
+   "move_in": "2029.06",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-10-19 ~ 2026-10-19"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9920B",
+     "total": 2
+    },
+    {
+     "type": "084.9861B",
+     "total": 6
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gCOf7",
+   "hogangnono_name": "의왕역한신더휴",
+   "lat": 37.3209716,
+   "lon": 126.956107,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026910255",
+   "houseManageNo": "2026910255",
+   "houseSecd": "04",
+   "region": "부산",
+   "supply_kind": "무순위(사후)",
+   "name": "e편한세상 에코델타 센터포인트(19BL)",
+   "builder": "부산도시공사",
+   "notice_date": "2026-10-12",
+   "apply_period": "2026-10-19 ~ 2026-10-19",
+   "announce_date": "2026-10-22",
+   "phone": "",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-19",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910255&pblancNo=2026910255&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "부산광역시 강서구 강동동 에코델타시티 내 공동 19BL",
+   "total_units_text": "1세대",
+   "total_units": 1,
+   "contract_period": "2026-11-06 ~ 2026-11-06",
+   "homepage": "",
+   "move_in": "2026.12",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-10-19 ~ 2026-10-19"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9821A",
+     "total": 1
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "e5Ycf",
+   "hogangnono_name": "e편한세상에코델타센터포인트",
+   "lat": 35.1443166,
+   "lon": 128.914886,
+   "score": 45,
+   "tags": [
+    "무순위·잔여세대",
+    "소량 공급"
+   ],
+   "status": "closed"
+  },
+  {
+   "pblancNo": "2026910254",
+   "houseManageNo": "2026910254",
+   "houseSecd": "04",
+   "region": "부산",
+   "supply_kind": "무순위(사후)",
+   "name": "에코델타시티 푸르지오 센터파크(18BL)",
+   "builder": "부산도시공사",
+   "notice_date": "2026-10-12",
+   "apply_period": "2026-10-19 ~ 2026-10-19",
+   "announce_date": "2026-10-22",
+   "phone": "",
+   "apply_start": "2026-10-19",
+   "apply_end": "2026-10-19",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910254&pblancNo=2026910254&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "부산광역시 강서구 강동동 에코델타시티 내 공동 18BL",
+   "total_units_text": "1세대",
+   "total_units": 1,
+   "contract_period": "2026-11-06 ~ 2026-11-06",
+   "homepage": "",
+   "move_in": "2026.12",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-10-19 ~ 2026-10-19"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.7660B",
+     "total": 1
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "em19b",
+   "hogangnono_name": "에코델타시티푸르지오센터파크",
+   "lat": 35.147095162156,
+   "lon": 128.915986319087,
+   "score": 45,
+   "tags": [
+    "무순위·잔여세대",
+    "소량 공급"
    ],
    "status": "closed"
   },
@@ -15763,6 +16111,211 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026910310",
+   "houseManageNo": "2026910310",
+   "houseSecd": "04",
+   "region": "인천",
+   "supply_kind": "무순위(사후)",
+   "name": "계양신도시 카이브 유보라(AC3BL)",
+   "builder": "(주)반도건설",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-09 ~ 2026-12-09",
+   "announce_date": "2026-12-14",
+   "phone": "",
+   "apply_start": "2026-12-09",
+   "apply_end": "2026-12-09",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
+   "total_units_text": "190세대",
+   "total_units": 190,
+   "contract_period": "2026-12-17 ~ 2026-12-17",
+   "homepage": "",
+   "move_in": "2029.08",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-09 ~ 2026-12-09"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.3473A",
+     "total": 170
+    },
+    {
+     "type": "084.9714E",
+     "total": 20
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gVz60",
+   "hogangnono_name": "계양신도시카이브유보라AC3BL",
+   "lat": 37.5546331914023,
+   "lon": 126.753007462125,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910309",
+   "houseManageNo": "2026910309",
+   "houseSecd": "04",
+   "region": "인천",
+   "supply_kind": "무순위(사후)",
+   "name": "계양신도시 카이브 유보라(AC4BL)",
+   "builder": "(주)반도건설",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-09 ~ 2026-12-09",
+   "announce_date": "2026-12-14",
+   "phone": "",
+   "apply_start": "2026-12-09",
+   "apply_end": "2026-12-09",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910309&pblancNo=2026910309&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
+   "total_units_text": "176세대",
+   "total_units": 176,
+   "contract_period": "2026-12-17 ~ 2026-12-17",
+   "homepage": "",
+   "move_in": "2029.08",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-09 ~ 2026-12-09"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.3473A",
+     "total": 157
+    },
+    {
+     "type": "084.9714E",
+     "total": 19
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gWL7d",
+   "hogangnono_name": "계양신도시카이브유보라AC4BL",
+   "lat": 37.5540518247157,
+   "lon": 126.761710871535,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026950102",
+   "houseManageNo": "2026950102",
+   "houseSecd": "02",
+   "region": "서울",
+   "house_kind": "오피스텔",
+   "name": "왕십리역 어반홈스 A동",
+   "builder": "교보자산신탁(주)",
+   "phone": "1668-1252",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-09 ~ 2026-12-15",
+   "announce_date": "2026-12-18",
+   "apply_start": "2026-12-09",
+   "apply_end": "2026-12-15",
+   "category": "other",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02",
+   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
+   "address": "서울특별시 성동구 도선동 114,115번지",
+   "total_units_text": "17세대",
+   "total_units": 17,
+   "contract_period": "2026-12-19 ~ 2026-12-24",
+   "homepage": "https://www.왕십리역어반홈스.kr",
+   "move_in": "2026.12",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-09 ~ 2026-12-15"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "32E",
+     "area": 32.84,
+     "total": 1,
+     "price": 57018,
+     "price_per_pyeong": 5740
+    },
+    {
+     "type": "35A",
+     "area": 35.83,
+     "total": 3,
+     "price": 59520,
+     "price_per_pyeong": 5492
+    },
+    {
+     "type": "36C",
+     "area": 36.25,
+     "total": 5,
+     "price": 59312,
+     "price_per_pyeong": 5409
+    },
+    {
+     "type": "37B",
+     "area": 37.05,
+     "total": 3,
+     "price": 59520,
+     "price_per_pyeong": 5311
+    },
+    {
+     "type": "37F",
+     "area": 37.26,
+     "total": 1,
+     "price": 58478,
+     "price_per_pyeong": 5188
+    },
+    {
+     "type": "38D",
+     "area": 38.04,
+     "total": 4,
+     "price": 58999,
+     "price_per_pyeong": 5127
+    }
+   ],
+   "prices": {
+    "32E": 57018,
+    "35A": 59520,
+    "36C": 59312,
+    "37B": 59520,
+    "37F": 58478,
+    "38D": 58999
+   },
+   "price_min": 57018,
+   "price_max": 59520,
+   "hogangnono_id": "gJA8f",
+   "hogangnono_name": "왕십리역어반홈스",
+   "lat": 37.5631696,
+   "lon": 127.0348413,
+   "score": 20,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026950101",
    "houseManageNo": "2026950101",
    "houseSecd": "02",
@@ -15846,6 +16399,95 @@
    "score": 10,
    "tags": [
     "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026940271",
+   "houseManageNo": "2026940271",
+   "houseSecd": "11",
+   "region": "충남",
+   "supply_kind": "임의공급",
+   "name": "두정역 푸르지오 그랑피크",
+   "builder": "주식회사 케이티앤지",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-11 ~ 2026-12-11",
+   "announce_date": "2026-12-16",
+   "phone": "",
+   "apply_start": "2026-12-11",
+   "apply_end": "2026-12-11",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940271&pblancNo=2026940271&houseSecd=11",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "충청남도 천안시 서북구 성정동 511번지 일원",
+   "total_units_text": "50세대",
+   "total_units": 50,
+   "contract_period": "2026-12-18 ~ 2026-12-18",
+   "homepage": "",
+   "move_in": "2030.01",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-11 ~ 2026-12-11"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9808A",
+     "price": 37600,
+     "total": 5,
+     "price_per_pyeong": 2072
+    },
+    {
+     "type": "059.9657B",
+     "price": 36500,
+     "total": 10,
+     "price_per_pyeong": 2012
+    },
+    {
+     "type": "074.9304",
+     "price": 44700,
+     "total": 5,
+     "price_per_pyeong": 1972
+    },
+    {
+     "type": "084.6795",
+     "price": 55300,
+     "total": 20,
+     "price_per_pyeong": 2159
+    },
+    {
+     "type": "101.9795",
+     "price": 60700,
+     "total": 5,
+     "price_per_pyeong": 1968
+    },
+    {
+     "type": "114.6527",
+     "price": 69000,
+     "total": 5,
+     "price_per_pyeong": 1989
+    }
+   ],
+   "prices": {
+    "059.9808A": 37600,
+    "059.9657B": 36500,
+    "074.9304": 44700,
+    "084.6795": 55300,
+    "101.9795": 60700,
+    "114.6527": 69000
+   },
+   "price_min": 36500,
+   "price_max": 69000,
+   "hogangnono_id": "gN71c",
+   "hogangnono_name": "두정역푸르지오그랑피크",
+   "lat": 36.8264619817343,
+   "lon": 127.14698939673,
+   "score": 30,
+   "tags": [
+    "무순위·잔여세대"
    ],
    "status": "upcoming"
   },
