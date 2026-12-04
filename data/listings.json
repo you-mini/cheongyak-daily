@@ -1,575 +1,8 @@
 {
- "updated_at": "2026-12-04 06:05 KST",
+ "updated_at": "2026-12-04 19:45 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 205,
+ "count": 195,
  "items": [
-  {
-   "pblancNo": "2026950087",
-   "houseManageNo": "2026950087",
-   "houseSecd": "02",
-   "region": "서울",
-   "house_kind": "오피스텔",
-   "name": "당산역 더클래스 한강",
-   "builder": "당산동6가 신축판매",
-   "phone": "1668-5468",
-   "notice_date": "2026-10-06",
-   "apply_period": "2026-10-13 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "apply_start": "2026-10-13",
-   "apply_end": "2026-10-20",
-   "category": "other",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950087&pblancNo=2026950087&houseSecd=02",
-   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
-   "address": "서울특별시 영등포구 당산동6가 341-1번지",
-   "total_units_text": "5세대",
-   "total_units": 5,
-   "contract_period": "2026-10-24 ~ 2026-10-26",
-   "homepage": "https://www.더클래스한강.com",
-   "move_in": "2026.10",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-13 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "A",
-     "area": 36.88,
-     "total": 5,
-     "price": 57785,
-     "price_per_pyeong": 5180
-    }
-   ],
-   "prices": {
-    "A": 57785
-   },
-   "price_min": 57785,
-   "price_max": 57785,
-   "hogangnono_id": "gHV66",
-   "hogangnono_name": "소미더클래스한강",
-   "lat": 37.5357216,
-   "lon": 126.8997765,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940218",
-   "houseManageNo": "2026940218",
-   "houseSecd": "11",
-   "region": "경기",
-   "supply_kind": "임의공급",
-   "name": "고덕신도시 아테라 A-63블록 공공분양주택(2차)",
-   "builder": "한국토지주택공사 경기남부지역본부",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-14 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "phone": "",
-   "apply_start": "2026-10-14",
-   "apply_end": "2026-10-20",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940218&pblancNo=2026940218&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 평택시 고덕동, 고덕면 일원(평택고덕국제화계획지구 내 A-63BL)",
-   "total_units_text": "39세대",
-   "total_units": 39,
-   "contract_period": "2026-10-24 ~ 2026-10-24",
-   "homepage": "",
-   "move_in": "2028.10",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-14 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "074.5900A",
-     "price": 47552,
-     "total": 10,
-     "price_per_pyeong": 2107
-    },
-    {
-     "type": "074.7200B",
-     "price": 47635,
-     "total": 4,
-     "price_per_pyeong": 2107
-    },
-    {
-     "type": "084.5600A",
-     "price": 53908,
-     "total": 10,
-     "price_per_pyeong": 2107
-    },
-    {
-     "type": "084.5600B",
-     "price": 53908,
-     "total": 15,
-     "price_per_pyeong": 2107
-    }
-   ],
-   "prices": {
-    "074.5900A": 47552,
-    "074.7200B": 47635,
-    "084.5600A": 53908,
-    "084.5600B": 53908
-   },
-   "price_min": 47552,
-   "price_max": 53908,
-   "hogangnono_id": "gLZa7",
-   "hogangnono_name": "고덕신도시아테라",
-   "lat": 37.0541628,
-   "lon": 127.018291,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940224",
-   "houseManageNo": "2026940224",
-   "houseSecd": "11",
-   "region": "서울",
-   "supply_kind": "임의공급",
-   "name": "더 리치먼드 미아(2차)",
-   "builder": "우리자산신탁 주식회사",
-   "notice_date": "2026-10-15",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-26",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940224&pblancNo=2026940224&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "서울특별시 강북구 미아동 703-13번지",
-   "total_units_text": "16세대",
-   "total_units": 16,
-   "contract_period": "2026-10-28 ~ 2026-10-28",
-   "homepage": "",
-   "move_in": "2028.09",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "049.7500A",
-     "price": 80200,
-     "total": 16,
-     "price_per_pyeong": 5329
-    }
-   ],
-   "prices": {
-    "049.7500A": 80200
-   },
-   "price_min": 80200,
-   "price_max": 80200,
-   "hogangnono_id": "gQ151",
-   "hogangnono_name": "더리치먼드미아",
-   "lat": 37.620258347225,
-   "lon": 127.021264917283,
-   "score": 60,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940222",
-   "houseManageNo": "2026940222",
-   "houseSecd": "11",
-   "region": "서울",
-   "supply_kind": "임의공급",
-   "name": "해링턴플레이스 노원 센트럴(3차)",
-   "builder": "주식회사 엘앤피개발",
-   "notice_date": "2026-10-15",
-   "apply_period": "2026-10-19 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-20",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940222&pblancNo=2026940222&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "서울특별시 노원구 노원로 495 (상계동 690)",
-   "total_units_text": "13세대",
-   "total_units": 13,
-   "contract_period": "2026-10-24 ~ 2026-10-24",
-   "homepage": "",
-   "move_in": "2027.04",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "059.7419B",
-     "price": 86500,
-     "total": 13,
-     "price_per_pyeong": 4786
-    }
-   ],
-   "prices": {
-    "059.7419B": 86500
-   },
-   "price_min": 86500,
-   "price_max": 86500,
-   "hogangnono_id": "gPxcc",
-   "hogangnono_name": "해링턴플레이스노원센트럴",
-   "lat": 37.6597323114548,
-   "lon": 127.06321810796,
-   "score": 60,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910262",
-   "houseManageNo": "2026910262",
-   "houseSecd": "04",
-   "region": "경기",
-   "supply_kind": "무순위(사후)",
-   "name": "화성 송산 동원로얄듀크 포레(2차)",
-   "builder": "코리아신탁(주)",
-   "notice_date": "2026-10-14",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-22",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910262&pblancNo=2026910262&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 화성시 병점구 화산로 9",
-   "total_units_text": "5세대",
-   "total_units": 5,
-   "contract_period": "2026-10-26 ~ 2026-10-26",
-   "homepage": "",
-   "move_in": "2026.11",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.9631A",
-     "total": 2
-    },
-    {
-     "type": "084.5993C",
-     "total": 1
-    },
-    {
-     "type": "090.9392",
-     "total": 1
-    },
-    {
-     "type": "123.0091",
-     "total": 1
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "emQa0",
-   "hogangnono_name": "화성송산동원로얄듀크파크",
-   "lat": 37.2075922,
-   "lon": 127.009699,
-   "score": 55,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권",
-    "소량 공급"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910259",
-   "houseManageNo": "2026910259",
-   "houseSecd": "04",
-   "region": "인천",
-   "supply_kind": "무순위(사후)",
-   "name": "시티오씨엘 9단지 오션파크뷰",
-   "builder": "코리아신탁(주)",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-22",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910259&pblancNo=2026910259&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "인천광역시 미추홀구 학익동 인천 용현·학익 1블록 도시개발구역 공동3BL",
-   "total_units_text": "68세대",
-   "total_units": 68,
-   "contract_period": "2026-10-23 ~ 2026-10-23",
-   "homepage": "",
-   "move_in": "2030.04",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "075.9096",
-     "total": 68
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "gNzb9",
-   "hogangnono_name": "시티오씨엘9단지오션파크뷰",
-   "lat": 37.4385046009576,
-   "lon": 126.638619554675,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910260",
-   "houseManageNo": "2026910260",
-   "houseSecd": "04",
-   "region": "경기",
-   "supply_kind": "무순위(사후)",
-   "name": "의왕역 한신더휴",
-   "builder": "우성4차아파트 및 주변가로주택정비사업조합",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-23",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910260&pblancNo=2026910260&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 의왕시 삼동 244-1번지 일원",
-   "total_units_text": "8세대",
-   "total_units": 8,
-   "contract_period": "2026-10-29 ~ 2026-10-29",
-   "homepage": "",
-   "move_in": "2029.06",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "059.9920B",
-     "total": 2
-    },
-    {
-     "type": "084.9861B",
-     "total": 6
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "gCOf7",
-   "hogangnono_name": "의왕역한신더휴",
-   "lat": 37.3209716,
-   "lon": 126.956107,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910255",
-   "houseManageNo": "2026910255",
-   "houseSecd": "04",
-   "region": "부산",
-   "supply_kind": "무순위(사후)",
-   "name": "e편한세상 에코델타 센터포인트(19BL)",
-   "builder": "부산도시공사",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-22",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910255&pblancNo=2026910255&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "부산광역시 강서구 강동동 에코델타시티 내 공동 19BL",
-   "total_units_text": "1세대",
-   "total_units": 1,
-   "contract_period": "2026-11-06 ~ 2026-11-06",
-   "homepage": "",
-   "move_in": "2026.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.9821A",
-     "total": 1
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "e5Ycf",
-   "hogangnono_name": "e편한세상에코델타센터포인트",
-   "lat": 35.1443166,
-   "lon": 128.914886,
-   "score": 45,
-   "tags": [
-    "무순위·잔여세대",
-    "소량 공급"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910254",
-   "houseManageNo": "2026910254",
-   "houseSecd": "04",
-   "region": "부산",
-   "supply_kind": "무순위(사후)",
-   "name": "에코델타시티 푸르지오 센터파크(18BL)",
-   "builder": "부산도시공사",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-22",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910254&pblancNo=2026910254&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "부산광역시 강서구 강동동 에코델타시티 내 공동 18BL",
-   "total_units_text": "1세대",
-   "total_units": 1,
-   "contract_period": "2026-11-06 ~ 2026-11-06",
-   "homepage": "",
-   "move_in": "2026.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.7660B",
-     "total": 1
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "em19b",
-   "hogangnono_name": "에코델타시티푸르지오센터파크",
-   "lat": 35.147095162156,
-   "lon": 128.915986319087,
-   "score": 45,
-   "tags": [
-    "무순위·잔여세대",
-    "소량 공급"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910252",
-   "houseManageNo": "2026910252",
-   "houseSecd": "04",
-   "region": "울산",
-   "supply_kind": "무순위(사후)",
-   "name": "그랑라크 에일린의 뜰",
-   "builder": "남구비14구역주택재개발정비사업조합",
-   "notice_date": "2026-10-14",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-22",
-   "phone": "",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910252&pblancNo=2026910252&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "울산광역시 남구 야음동 350-5번지 일원",
-   "total_units_text": "18세대",
-   "total_units": 18,
-   "contract_period": "2026-10-29 ~ 2026-10-29",
-   "homepage": "",
-   "move_in": "2029.11",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "059.9900B",
-     "total": 1
-    },
-    {
-     "type": "059.9700C",
-     "total": 17
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "faoc4",
-   "hogangnono_name": "울산그랑라크에일린의뜰",
-   "lat": 35.5180159,
-   "lon": 129.33884,
-   "score": 40,
-   "tags": [
-    "무순위·잔여세대"
-   ],
-   "status": "closed"
-  },
   {
    "pblancNo": "2026000458",
    "houseManageNo": "2026000458",
@@ -717,69 +150,6 @@
    "hogangnono_name": "산곡역자이힐스테이트&하늘채",
    "lat": 37.510015,
    "lon": 126.701601,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026950092",
-   "houseManageNo": "2026950092",
-   "houseSecd": "02",
-   "region": "서울",
-   "house_kind": "오피스텔",
-   "name": "목동윤슬자이",
-   "builder": "신영부동산신탁 주식회사",
-   "phone": "1833-6515",
-   "notice_date": "2026-10-14",
-   "apply_period": "2026-10-19 ~ 2026-10-19",
-   "announce_date": "2026-10-23",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-19",
-   "category": "other",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950092&pblancNo=2026950092&houseSecd=02",
-   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
-   "address": "서울특별시 양천구 목동 924, 924-3, 924-5",
-   "total_units_text": "17세대",
-   "total_units": 17,
-   "contract_period": "2026-10-24 ~ 2026-10-24",
-   "homepage": "https://xi.co.kr/MDX",
-   "move_in": "2030.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-19"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "114B",
-     "area": 114.2462,
-     "total": 15,
-     "price": 318400,
-     "price_per_pyeong": 9213
-    },
-    {
-     "type": "203AD",
-     "area": 203.3496,
-     "total": 2,
-     "price": 669000,
-     "price_per_pyeong": 10876
-    }
-   ],
-   "prices": {
-    "114B": 318400,
-    "203AD": 669000
-   },
-   "price_min": 318400,
-   "price_max": 669000,
-   "hogangnono_id": "gQTb8",
-   "hogangnono_name": "목동윤슬자이",
-   "lat": 37.5295659,
-   "lon": 126.8711834,
    "score": 20,
    "tags": [
     "수도권"
@@ -989,132 +359,6 @@
    "lon": 129.0796488,
    "score": 10,
    "tags": [],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026950091",
-   "houseManageNo": "2026950091",
-   "houseSecd": "02",
-   "region": "경기",
-   "house_kind": "오피스텔",
-   "name": "수원역 아너스빌 플라츠",
-   "builder": "동아건설산업 (주)",
-   "phone": "031-227-0401",
-   "notice_date": "2026-10-13",
-   "apply_period": "2026-10-19 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-20",
-   "category": "other",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950091&pblancNo=2026950091&houseSecd=02",
-   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
-   "address": "경기도 수원시 팔달구 고등동 334번지",
-   "total_units_text": "3세대",
-   "total_units": 3,
-   "contract_period": "2026-10-24 ~ 2026-10-24",
-   "homepage": "http://수원역아너스빌.com",
-   "move_in": "2029.03",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "119A",
-     "area": 119.89,
-     "total": 3,
-     "price": 97700,
-     "price_per_pyeong": 2694
-    }
-   ],
-   "prices": {
-    "119A": 97700
-   },
-   "price_min": 97700,
-   "price_max": 97700,
-   "hogangnono_id": "gQA98",
-   "hogangnono_name": "수원역아너스빌플라츠",
-   "lat": 37.2705189,
-   "lon": 126.9992846,
-   "score": 10,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026950077",
-   "houseManageNo": "2026950077",
-   "houseSecd": "02",
-   "region": "경기",
-   "house_kind": "오피스텔",
-   "name": "옥정중앙역 대방 디에트르Ⅱ",
-   "builder": "대방건설 주식회사",
-   "phone": "1688-7002",
-   "notice_date": "2026-10-08",
-   "apply_period": "2026-10-19 ~ 2026-10-20",
-   "announce_date": "2026-10-26",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-20",
-   "category": "other",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950077&pblancNo=2026950077&houseSecd=02",
-   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
-   "address": "경기도 양주시 옥정동 962-9, 962-8번지(옥정지구 중상1, 복합1블록)",
-   "total_units_text": "853세대",
-   "total_units": 853,
-   "contract_period": "2026-10-28 ~ 2026-10-29",
-   "homepage": "https://detre-ojop.co.kr",
-   "move_in": "2030.06",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "119OA",
-     "area": 119.9569,
-     "total": 6,
-     "price": 77890,
-     "price_per_pyeong": 2147
-    },
-    {
-     "type": "119OB",
-     "area": 119.8284,
-     "total": 6,
-     "price": 77240,
-     "price_per_pyeong": 2131
-    },
-    {
-     "type": "119OC",
-     "area": 119.9734,
-     "total": 6,
-     "price": 81990,
-     "price_per_pyeong": 2259
-    }
-   ],
-   "prices": {
-    "119OA": 77890,
-    "119OB": 77240,
-    "119OC": 81990
-   },
-   "price_min": 77240,
-   "price_max": 81990,
-   "hogangnono_id": "gXLb8",
-   "hogangnono_name": "옥정중앙역대방디에트르Ⅱ",
-   "lat": 37.8237569,
-   "lon": 127.0931255,
-   "score": 10,
-   "tags": [
-    "수도권"
-   ],
    "status": "closed"
   },
   {
@@ -1557,66 +801,6 @@
    "hogangnono_name": "천안아산역아산그랑시티필하우스",
    "lat": 36.778446538998,
    "lon": 127.115808484941,
-   "score": 0,
-   "tags": [],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026850051",
-   "houseManageNo": "2026850051",
-   "houseSecd": "03",
-   "region": "부산",
-   "house_kind": "공공지원민간임대",
-   "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
-   "builder": "대방건설 주식회사",
-   "phone": "1688-9005",
-   "notice_date": "2026-10-12",
-   "apply_period": "2026-10-19 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-20",
-   "category": "other",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850051&pblancNo=2026850051&houseSecd=03",
-   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
-   "address": "부산광역시 강서구 범방동 2008번지",
-   "total_units_text": "80세대",
-   "total_units": 80,
-   "contract_period": "2026-10-26 ~ 2026-10-27",
-   "homepage": "http://detre-bg.co.kr/",
-   "move_in": "2027.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-19 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "공공지원민간임대",
-     "area": 59.8947,
-     "total": 0
-    },
-    {
-     "type": "59A-1",
-     "price": 19380
-    },
-    {
-     "type": "59B-1",
-     "price": 19522
-    }
-   ],
-   "prices": {
-    "59A-1": 19380,
-    "59B-1": 19522
-   },
-   "price_min": 19380,
-   "price_max": 19522,
-   "hogangnono_id": "gIVfd",
-   "hogangnono_name": "부경경마공원역대방디에트르더리버(AP1BL)",
-   "lat": 35.15412,
-   "lon": 128.884962,
    "score": 0,
    "tags": [],
    "status": "closed"
@@ -16111,6 +15295,77 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026950100",
+   "houseManageNo": "2026950100",
+   "houseSecd": "02",
+   "region": "경기",
+   "house_kind": "오피스텔",
+   "name": "호반써밋 에디션 위례",
+   "builder": "(주)호반건설",
+   "phone": "02-6010-7900",
+   "notice_date": "2026-12-03",
+   "apply_period": "2026-12-08 ~ 2026-12-08",
+   "announce_date": "2026-12-11",
+   "apply_start": "2026-12-08",
+   "apply_end": "2026-12-08",
+   "category": "other",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02",
+   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
+   "address": "경기도 하남시 학암동 648, 648-1 일원 (위례택지개발지구 일반상업용지 9-1, 9-2BL)",
+   "total_units_text": "576세대",
+   "total_units": 576,
+   "contract_period": "2026-12-12 ~ 2026-12-12",
+   "homepage": "https://호반써밋에디션-위례.com/",
+   "move_in": "2031.02",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-08 ~ 2026-12-08"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "121A",
+     "area": 121.9062,
+     "total": 284,
+     "price": 175170,
+     "price_per_pyeong": 4750
+    },
+    {
+     "type": "121B",
+     "area": 121.7587,
+     "total": 284,
+     "price": 183740,
+     "price_per_pyeong": 4989
+    },
+    {
+     "type": "186",
+     "area": 186.9725,
+     "total": 8,
+     "price": 478600,
+     "price_per_pyeong": 8462
+    }
+   ],
+   "prices": {
+    "121A": 175170,
+    "121B": 183740,
+    "186": 478600
+   },
+   "price_min": 175170,
+   "price_max": 478600,
+   "hogangnono_id": "h0Na9",
+   "hogangnono_name": "호반써밋에디션위례",
+   "lat": 37.4883466,
+   "lon": 127.1571927,
+   "score": 10,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026910310",
    "houseManageNo": "2026910310",
    "houseSecd": "04",
@@ -16615,6 +15870,99 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026000595",
+   "houseManageNo": "2026000595",
+   "houseSecd": "",
+   "region": "경기",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "용인반도체클러스터 라온프라이빗 파크원",
+   "builder": "라온건설(주)",
+   "phone": "1533-3262",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-14 ~ 2026-12-17",
+   "announce_date": "2026-12-23",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-17",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 용인시 처인구 원삼면 용인반도체클러스터 일반산업단지 D2BL",
+   "total_units_text": "564세대",
+   "total_units": 564,
+   "contract_period": "2027-01-04 ~ 2027-01-06",
+   "homepage": "http://yongin-raon.com",
+   "move_in": "2029.08",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-14~2026-12-15",
+      "2026-12-14~2026-12-15"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-16",
+      "2026-12-16"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-17",
+      "2026-12-17"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9800A",
+     "area": 80.5753,
+     "general": 9,
+     "special": 201,
+     "total": 210,
+     "price": 43950,
+     "price_per_pyeong": 2422
+    },
+    {
+     "type": "059.9800B",
+     "area": 80.7653,
+     "general": 3,
+     "special": 133,
+     "total": 136,
+     "price": 43000,
+     "price_per_pyeong": 2370
+    },
+    {
+     "type": "084.9800",
+     "area": 112.6637,
+     "general": 8,
+     "special": 210,
+     "total": 218,
+     "price": 56130,
+     "price_per_pyeong": 2184
+    }
+   ],
+   "prices": {
+    "059.9800A": 43950,
+    "059.9800B": 43000,
+    "084.9800": 56130
+   },
+   "price_min": 43000,
+   "price_max": 56130,
+   "hogangnono_id": "gOped",
+   "hogangnono_name": "용인반도체클러스터라온프라이빗파크원",
+   "lat": 37.1615014292652,
+   "lon": 127.316629161258,
+   "score": 20,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026000619",
    "houseManageNo": "2026000619",
    "houseSecd": "",
@@ -16810,6 +16158,200 @@
    "score": 20,
    "tags": [
     "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000621",
+   "houseManageNo": "2026000621",
+   "houseSecd": "",
+   "region": "경기",
+   "house_kind": "국민",
+   "sale_kind": "분양주택",
+   "name": "의정부법조타운지구 S1블록 공공분양주택",
+   "builder": "남광토건(주), 경안종합건설(주), (주)창조종합건설",
+   "phone": "031-528-2224",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-15 ~ 2026-12-18",
+   "announce_date": "2027-01-06",
+   "apply_start": "2026-12-15",
+   "apply_end": "2026-12-18",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 의정부시 고산동 698번지 일원 의정부법조타운 공공주택지구 내 S1블록",
+   "total_units_text": "354세대",
+   "total_units": 354,
+   "contract_period": "2027-03-25 ~ 2027-03-31",
+   "homepage": "https://apply.lh.or.kr",
+   "move_in": "2030.08",
+   "schedule": [
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-15~2026-12-16",
+      "2026-12-15~2026-12-16"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-17~2026-12-18",
+      "2026-12-17~2026-12-18"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.0000A",
+     "area": 83.3736,
+     "general": 49,
+     "special": 144,
+     "total": 193,
+     "price": 44807,
+     "price_per_pyeong": 2511
+    },
+    {
+     "type": "059.0000B",
+     "area": 83.3041,
+     "general": 20,
+     "special": 53,
+     "total": 73,
+     "price": 44770,
+     "price_per_pyeong": 2508
+    },
+    {
+     "type": "074.0000A",
+     "area": 104.1301,
+     "general": 8,
+     "special": 30,
+     "total": 38,
+     "price": 54283,
+     "price_per_pyeong": 2425
+    },
+    {
+     "type": "084.0000A",
+     "area": 118.13,
+     "general": 11,
+     "special": 39,
+     "total": 50,
+     "price": 61581,
+     "price_per_pyeong": 2424
+    }
+   ],
+   "prices": {
+    "059.0000A": 44807,
+    "059.0000B": 44770,
+    "074.0000A": 54283,
+    "084.0000A": 61581
+   },
+   "price_min": 44770,
+   "price_max": 61581,
+   "hogangnono_id": "gQo3e",
+   "hogangnono_name": "의정부법조타운S1블록",
+   "lat": 37.7275359,
+   "lon": 127.0984884,
+   "score": 30,
+   "tags": [
+    "수도권",
+    "공공분양"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000617",
+   "houseManageNo": "2026000617",
+   "houseSecd": "",
+   "region": "경기",
+   "house_kind": "국민",
+   "sale_kind": "분양주택",
+   "name": "의정부법조타운지구 S3블록 공공분양주택",
+   "builder": "디엘건설 주식회사, (주) 대림",
+   "phone": "031-528-2224",
+   "notice_date": "2026-12-04",
+   "apply_period": "2026-12-15 ~ 2026-12-18",
+   "announce_date": "2027-01-05",
+   "apply_start": "2026-12-15",
+   "apply_end": "2026-12-18",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 의정부시 고산동 536번지 일원 의정부법조타운 공공주택지구 내 S3블록",
+   "total_units_text": "544세대",
+   "total_units": 544,
+   "contract_period": "2027-03-25 ~ 2027-03-31",
+   "homepage": "https://apply.lh.or.kr/",
+   "move_in": "2030.01",
+   "schedule": [
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-15~2026-12-16",
+      "2026-12-15~2026-12-16"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-17~2026-12-18",
+      "2026-12-17~2026-12-18"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.0000A",
+     "area": 81.4736,
+     "general": 70,
+     "special": 199,
+     "total": 269,
+     "price": 44831,
+     "price_per_pyeong": 2512
+    },
+    {
+     "type": "059.0000B",
+     "area": 81.4057,
+     "general": 38,
+     "special": 105,
+     "total": 143,
+     "price": 44794,
+     "price_per_pyeong": 2510
+    },
+    {
+     "type": "081.0000A",
+     "area": 111.1992,
+     "general": 20,
+     "special": 66,
+     "total": 86,
+     "price": 59352,
+     "price_per_pyeong": 2422
+    },
+    {
+     "type": "081.0000B",
+     "area": 111.2399,
+     "general": 11,
+     "special": 35,
+     "total": 46,
+     "price": 59374,
+     "price_per_pyeong": 2423
+    }
+   ],
+   "prices": {
+    "059.0000A": 44831,
+    "059.0000B": 44794,
+    "081.0000A": 59352,
+    "081.0000B": 59374
+   },
+   "price_min": 44794,
+   "price_max": 59374,
+   "hogangnono_id": "gMhce",
+   "hogangnono_name": "의정부법조타운S3",
+   "lat": 37.7247768,
+   "lon": 127.1003628,
+   "score": 30,
+   "tags": [
+    "수도권",
+    "공공분양"
    ],
    "status": "upcoming"
   }
