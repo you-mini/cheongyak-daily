@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-05 03:19 KST",
+ "updated_at": "2026-12-05 12:01 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 195,
+ "count": 192,
  "items": [
   {
    "pblancNo": "2026000458",
@@ -154,110 +154,6 @@
    "tags": [
     "수도권"
    ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000471",
-   "houseManageNo": "2026000471",
-   "houseSecd": "",
-   "region": "광주",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "한양립스 에듀포레(조합원 취소분)",
-   "builder": "(주)한양건설",
-   "phone": "062-946-5552",
-   "notice_date": "2026-10-08",
-   "apply_period": "2026-10-19 ~ 2026-10-20",
-   "announce_date": "2026-10-26",
-   "apply_start": "2026-10-19",
-   "apply_end": "2026-10-20",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000471&pblancNo=2026000471",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "전남광주통합특별시 광산구 하산동 269번지 일원",
-   "total_units_text": "19세대",
-   "total_units": 19,
-   "contract_period": "2026-11-06 ~ 2026-11-10",
-   "homepage": "http://www.한양립스에듀포레.kr",
-   "move_in": "2027.11",
-   "schedule": [
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-10-19",
-      "2026-10-19"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-10-20",
-      "2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.9680A",
-     "area": 111.0148,
-     "general": 3,
-     "special": 0,
-     "total": 3,
-     "price": 49900,
-     "price_per_pyeong": 1941
-    },
-    {
-     "type": "084.8642B",
-     "area": 109.8683,
-     "general": 9,
-     "special": 0,
-     "total": 9,
-     "price": 49500,
-     "price_per_pyeong": 1928
-    },
-    {
-     "type": "084.9904C",
-     "area": 110.5586,
-     "general": 1,
-     "special": 0,
-     "total": 1,
-     "price": 48500,
-     "price_per_pyeong": 1886
-    },
-    {
-     "type": "084.9636D",
-     "area": 110.1456,
-     "general": 5,
-     "special": 0,
-     "total": 5,
-     "price": 55800,
-     "price_per_pyeong": 2171
-    },
-    {
-     "type": "089.5130A",
-     "area": 116.5228,
-     "general": 1,
-     "special": 0,
-     "total": 1,
-     "price": 51700,
-     "price_per_pyeong": 1909
-    }
-   ],
-   "prices": {
-    "084.9680A": 49900,
-    "084.8642B": 49500,
-    "084.9904C": 48500,
-    "084.9636D": 55800,
-    "089.5130A": 51700
-   },
-   "price_min": 48500,
-   "price_max": 55800,
-   "hogangnono_id": "gEy40",
-   "hogangnono_name": "한양립스에듀포레",
-   "lat": 35.0984311,
-   "lon": 126.770873,
-   "score": 10,
-   "tags": [],
    "status": "closed"
   },
   {
@@ -803,139 +699,6 @@
    "lon": 127.115808484941,
    "score": 0,
    "tags": [],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910264",
-   "houseManageNo": "2026910264",
-   "houseSecd": "04",
-   "region": "경기",
-   "supply_kind": "무순위(사후)",
-   "name": "시흥 은계 에피트(조합원 취소분)",
-   "builder": "신극동아파트 가로주택정비사업조합",
-   "notice_date": "2026-10-15",
-   "apply_period": "2026-10-20 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "phone": "",
-   "apply_start": "2026-10-20",
-   "apply_end": "2026-10-20",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910264&pblancNo=2026910264&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 시흥시 은행동 289-31번지 일원",
-   "total_units_text": "16세대",
-   "total_units": 16,
-   "contract_period": "2026-10-28 ~ 2026-10-28",
-   "homepage": "",
-   "move_in": "2026.10",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-20 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "048.8190",
-     "total": 1
-    },
-    {
-     "type": "052.1850A",
-     "total": 10
-    },
-    {
-     "type": "059.6120A",
-     "total": 3
-    },
-    {
-     "type": "059.0570C",
-     "total": 2
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "gn4f8",
-   "hogangnono_name": "시흥은계에피트",
-   "lat": 37.4308125,
-   "lon": 126.794908,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026910261",
-   "houseManageNo": "2026910261",
-   "houseSecd": "04",
-   "region": "광주",
-   "supply_kind": "무순위(사후)",
-   "name": "올 뉴 챔피언스시티 1차",
-   "builder": "(주) 챔피언스시티복합개발피에프브이",
-   "notice_date": "2026-10-15",
-   "apply_period": "2026-10-20 ~ 2026-10-20",
-   "announce_date": "2026-10-23",
-   "phone": "",
-   "apply_start": "2026-10-20",
-   "apply_end": "2026-10-20",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910261&pblancNo=2026910261&houseSecd=04",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "전남광주통합특별시 북구 임동 100-1 일원 (구)전방·일신방직 부지 지구단위계획구역 A2BL)",
-   "total_units_text": "729세대",
-   "total_units": 729,
-   "contract_period": "2026-10-28 ~ 2026-10-28",
-   "homepage": "",
-   "move_in": "2030.11",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-20 ~ 2026-10-20"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.9730A",
-     "total": 189
-    },
-    {
-     "type": "084.9479B",
-     "total": 256
-    },
-    {
-     "type": "103.0590A",
-     "total": 117
-    },
-    {
-     "type": "112.3407A",
-     "total": 89
-    },
-    {
-     "type": "128.5318A",
-     "total": 77
-    },
-    {
-     "type": "214.8717D",
-     "total": 1
-    }
-   ],
-   "prices": {},
-   "price_min": null,
-   "price_max": null,
-   "hogangnono_id": "gqa88",
-   "hogangnono_name": "올뉴챔피언스시티1차",
-   "lat": 35.1639964,
-   "lon": 126.89389,
-   "score": 40,
-   "tags": [
-    "무순위·잔여세대"
-   ],
    "status": "closed"
   },
   {
@@ -13720,7 +13483,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026940267",
@@ -13885,7 +13648,7 @@
    "lon": 128.601305,
    "score": 0,
    "tags": [],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026930049",
