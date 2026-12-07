@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-07 11:45 KST",
+ "updated_at": "2026-12-08 08:13 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 184,
+ "count": 186,
  "items": [
   {
    "pblancNo": "2026940225",
@@ -14640,6 +14640,125 @@
    "score": 30,
    "tags": [
     "무순위·잔여세대"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910320",
+   "houseManageNo": "2026910320",
+   "houseSecd": "04",
+   "region": "경기",
+   "supply_kind": "무순위(사후)",
+   "name": "평택 고덕 우미 린 더 프리미어",
+   "builder": "우미건설(주),지에스건설(주),이에스아이주식회사",
+   "notice_date": "2026-12-08",
+   "apply_period": "2026-12-14 ~ 2026-12-14",
+   "announce_date": "2026-12-17",
+   "phone": "",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-14",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910320&pblancNo=2026910320&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 평택시 고덕 국제화계획지구 내 Abc-33블록",
+   "total_units_text": "5세대",
+   "total_units": 5,
+   "contract_period": "2026-12-22 ~ 2026-12-22",
+   "homepage": "",
+   "move_in": "2029.05",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-14 ~ 2026-12-14"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "111.5911A",
+     "total": 5
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gTYb1",
+   "hogangnono_name": "평택고덕우미린더프리미어",
+   "lat": 37.0510917257668,
+   "lon": 127.029265419824,
+   "score": 55,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권",
+    "소량 공급"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910321",
+   "houseManageNo": "2026910321",
+   "houseSecd": "04",
+   "region": "인천",
+   "supply_kind": "무순위(사후)",
+   "name": "청라 아크원 푸르지오",
+   "builder": "(주)청라스마트시티",
+   "notice_date": "2026-12-08",
+   "apply_period": "2026-12-14 ~ 2026-12-14",
+   "announce_date": "2026-12-17",
+   "phone": "",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-14",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910321&pblancNo=2026910321&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
+   "total_units_text": "324세대",
+   "total_units": 324,
+   "contract_period": "2026-12-23 ~ 2026-12-23",
+   "homepage": "",
+   "move_in": "2031.08",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-14 ~ 2026-12-14"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9443A",
+     "total": 102
+    },
+    {
+     "type": "084.9210B",
+     "total": 33
+    },
+    {
+     "type": "084.8592C",
+     "total": 59
+    },
+    {
+     "type": "084.9540D",
+     "total": 77
+    },
+    {
+     "type": "103.8518A",
+     "total": 53
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gTa64",
+   "hogangnono_name": "청라아크원푸르지오",
+   "lat": 37.5365742232278,
+   "lon": 126.620048729749,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
    ],
    "status": "upcoming"
   },
