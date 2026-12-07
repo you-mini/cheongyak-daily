@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07 03:09 KST",
+ "updated_at": "2026-12-07 11:45 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
  "count": 184,
  "items": [
@@ -12841,7 +12841,7 @@
     "최초 분양가 재공급",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910312",
@@ -12904,7 +12904,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910313",
@@ -12971,7 +12971,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000611",
@@ -13118,7 +13118,7 @@
     "수도권",
     "공공분양"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000612",
@@ -13221,7 +13221,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000574",
@@ -13334,7 +13334,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000588",
@@ -13441,7 +13441,7 @@
    "price_max": 410000,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000573",
@@ -13532,7 +13532,7 @@
    "lon": 127.3336494,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000572",
@@ -13623,7 +13623,7 @@
    "lon": 127.3277777,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000571",
@@ -13724,7 +13724,7 @@
    "lon": 127.3277777,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000570",
@@ -13825,7 +13825,7 @@
    "lon": 127.3277777,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026950089",
@@ -13936,7 +13936,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000592",
@@ -14037,7 +14037,7 @@
    "lon": 128.4794516,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000568",
@@ -14138,7 +14138,7 @@
    "lon": 128.0978115,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910308",
