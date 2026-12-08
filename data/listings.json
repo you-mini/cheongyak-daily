@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08 08:13 KST",
+ "updated_at": "2026-12-08 16:13 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 186,
+ "count": 183,
  "items": [
   {
    "pblancNo": "2026940225",
@@ -101,144 +101,6 @@
    "status": "closed"
   },
   {
-   "pblancNo": "2026940156",
-   "houseManageNo": "2026940156",
-   "houseSecd": "11",
-   "region": "서울",
-   "supply_kind": "임의공급",
-   "name": "방배 더 유엘 포레(2차)",
-   "builder": "대진빌라가로주택정비사업조합",
-   "notice_date": "2026-10-19",
-   "apply_period": "2026-10-22 ~ 2026-10-23",
-   "announce_date": "2026-10-28",
-   "phone": "",
-   "apply_start": "2026-10-22",
-   "apply_end": "2026-10-23",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940156&pblancNo=2026940156&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "서울특별시 서초구 효령로29길 16 (방배동, 방배 더 유엘포레)",
-   "total_units_text": "6세대",
-   "total_units": 6,
-   "contract_period": "2026-10-29 ~ 2026-10-30",
-   "homepage": "",
-   "move_in": "2026.11",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-22 ~ 2026-10-23"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "039.0400A",
-     "price": 84653,
-     "total": 4,
-     "price_per_pyeong": 7168
-    },
-    {
-     "type": "062.2400A",
-     "price": 149990,
-     "total": 1,
-     "price_per_pyeong": 7967
-    },
-    {
-     "type": "078.8900A",
-     "price": 166145,
-     "total": 1,
-     "price_per_pyeong": 6962
-    }
-   ],
-   "prices": {
-    "039.0400A": 84653,
-    "062.2400A": 149990,
-    "078.8900A": 166145
-   },
-   "price_min": 84653,
-   "price_max": 166145,
-   "hogangnono_id": "gra68",
-   "hogangnono_name": "방배더유엘포레",
-   "lat": 37.4823645,
-   "lon": 126.995677,
-   "score": 60,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940235",
-   "houseManageNo": "2026940235",
-   "houseSecd": "11",
-   "region": "경기",
-   "supply_kind": "임의공급",
-   "name": "운정 아이파크 포레스트(2차)",
-   "builder": "주식회사 하나자산신탁",
-   "notice_date": "2026-10-21",
-   "apply_period": "2026-10-23 ~ 2026-10-23",
-   "announce_date": "2026-10-28",
-   "phone": "",
-   "apply_start": "2026-10-23",
-   "apply_end": "2026-10-23",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940235&pblancNo=2026940235&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "파주메디컬클러스터 도시개발구역 A2BL (경기도 파주시 서패동 432번지 일원)",
-   "total_units_text": "20세대",
-   "total_units": 20,
-   "contract_period": "2026-11-04 ~ 2026-11-04",
-   "homepage": "",
-   "move_in": "2028.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-23 ~ 2026-10-23"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.9890C",
-     "price": 66260,
-     "total": 4,
-     "price_per_pyeong": 2577
-    },
-    {
-     "type": "099.3062",
-     "price": 76410,
-     "total": 5,
-     "price_per_pyeong": 2544
-    },
-    {
-     "type": "113.6508",
-     "price": 88930,
-     "total": 11,
-     "price_per_pyeong": 2587
-    }
-   ],
-   "prices": {
-    "084.9890C": 66260,
-    "099.3062": 76410,
-    "113.6508": 88930
-   },
-   "price_min": 66260,
-   "price_max": 88930,
-   "hogangnono_id": "gKb06",
-   "hogangnono_name": "운정아이파크포레스트",
-   "lat": 37.7135924,
-   "lon": 126.7045026,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
    "pblancNo": "2026940233",
    "houseManageNo": "2026940233",
    "houseSecd": "11",
@@ -300,68 +162,6 @@
    "hogangnono_name": "중앙하이츠원종역",
    "lat": 37.5245145,
    "lon": 126.806593,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940231",
-   "houseManageNo": "2026940231",
-   "houseSecd": "11",
-   "region": "경기",
-   "supply_kind": "임의공급",
-   "name": "의정부역 센트럴 아이파크 (5차)",
-   "builder": "아이파크현대산업개발(주)",
-   "notice_date": "2026-10-20",
-   "apply_period": "2026-10-23 ~ 2026-10-23",
-   "announce_date": "2026-10-28",
-   "phone": "",
-   "apply_start": "2026-10-23",
-   "apply_end": "2026-10-23",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940231&pblancNo=2026940231&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 의정부시 의정부동 253-19번지 일원",
-   "total_units_text": "8세대",
-   "total_units": 8,
-   "contract_period": "2026-10-30 ~ 2026-10-30",
-   "homepage": "",
-   "move_in": "2029.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-23 ~ 2026-10-23"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.8422A",
-     "price": 82600,
-     "total": 3,
-     "price_per_pyeong": 3218
-    },
-    {
-     "type": "084.7200B",
-     "price": 79600,
-     "total": 5,
-     "price_per_pyeong": 3106
-    }
-   ],
-   "prices": {
-    "084.8422A": 82600,
-    "084.7200B": 79600
-   },
-   "price_min": 79600,
-   "price_max": 82600,
-   "hogangnono_id": "elH1c",
-   "hogangnono_name": "의정부역센트럴아이파크",
-   "lat": 37.7423935,
-   "lon": 127.0440552,
    "score": 50,
    "tags": [
     "무순위·잔여세대",
@@ -12841,7 +12641,7 @@
     "최초 분양가 재공급",
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026910312",
@@ -12904,7 +12704,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026910313",
@@ -12971,7 +12771,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000611",
@@ -13936,7 +13736,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000592",
@@ -14189,7 +13989,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026950100",
@@ -14260,7 +14060,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910310",
