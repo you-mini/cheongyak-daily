@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-08 16:13 KST",
+ "updated_at": "2026-12-09 06:33 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 183,
+ "count": 184,
  "items": [
   {
    "pblancNo": "2026940225",
@@ -287,103 +287,6 @@
    "tags": [
     "무순위·잔여세대",
     "최초 분양가 재공급",
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940228",
-   "houseManageNo": "2026940228",
-   "houseSecd": "11",
-   "region": "서울",
-   "supply_kind": "임의공급",
-   "name": "마곡스카이온",
-   "builder": "서울빌라가로주택정비사업조합",
-   "notice_date": "2026-10-15",
-   "apply_period": "2026-10-26 ~ 2026-10-28",
-   "announce_date": "2026-11-02",
-   "phone": "",
-   "apply_start": "2026-10-26",
-   "apply_end": "2026-10-28",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940228&pblancNo=2026940228&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "서울특별시 강서구 방화동 584-1",
-   "total_units_text": "24세대",
-   "total_units": 24,
-   "contract_period": "2026-11-04 ~ 2026-11-05",
-   "homepage": "",
-   "move_in": "2028.01",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-26 ~ 2026-10-28"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "043.1547",
-     "price": 48600,
-     "total": 2,
-     "price_per_pyeong": 3723
-    },
-    {
-     "type": "044.5837",
-     "price": 54700,
-     "total": 6,
-     "price_per_pyeong": 4056
-    },
-    {
-     "type": "059.8594",
-     "price": 71500,
-     "total": 1,
-     "price_per_pyeong": 3949
-    },
-    {
-     "type": "059.7382",
-     "price": 67400,
-     "total": 9,
-     "price_per_pyeong": 3730
-    },
-    {
-     "type": "059.6713",
-     "price": 69800,
-     "total": 2,
-     "price_per_pyeong": 3867
-    },
-    {
-     "type": "059.1344",
-     "price": 68800,
-     "total": 3,
-     "price_per_pyeong": 3846
-    },
-    {
-     "type": "059.8594N",
-     "price": 60600,
-     "total": 1,
-     "price_per_pyeong": 3347
-    }
-   ],
-   "prices": {
-    "043.1547": 48600,
-    "044.5837": 54700,
-    "059.8594": 71500,
-    "059.7382": 67400,
-    "059.6713": 69800,
-    "059.1344": 68800,
-    "059.8594N": 60600
-   },
-   "price_min": 48600,
-   "price_max": 71500,
-   "hogangnono_id": "azAf8",
-   "hogangnono_name": "마곡힐스테이트",
-   "lat": 37.56414484460192,
-   "lon": 126.81787165831544,
-   "score": 60,
-   "tags": [
-    "무순위·잔여세대",
     "수도권"
    ],
    "status": "closed"
@@ -14355,6 +14258,61 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026940269",
+   "houseManageNo": "2026940269",
+   "houseSecd": "11",
+   "region": "경기",
+   "supply_kind": "임의공급",
+   "name": "풍무역세권 수자인 그라센트 2차(6차)",
+   "builder": "주식회사 비에스한양, 주식회사 비에스산업",
+   "notice_date": "2026-12-09",
+   "apply_period": "2026-12-11 ~ 2026-12-15",
+   "announce_date": "2026-12-18",
+   "phone": "",
+   "apply_start": "2026-12-11",
+   "apply_end": "2026-12-15",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269&houseSecd=11",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 김포시 풍무역세권도시개발사업 B1BL(김포시 사우동 167-1번지)",
+   "total_units_text": "6세대",
+   "total_units": 6,
+   "contract_period": "2026-12-19 ~ 2026-12-19",
+   "homepage": "",
+   "move_in": "2029.01",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-11 ~ 2026-12-15"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "105.2083",
+     "price": 82530,
+     "total": 6,
+     "price_per_pyeong": 2593
+    }
+   ],
+   "prices": {
+    "105.2083": 82530
+   },
+   "price_min": 82530,
+   "price_max": 82530,
+   "hogangnono_id": "gJ829",
+   "hogangnono_name": "풍무역세권수자인그라센트2차",
+   "lat": 37.6196353600987,
+   "lon": 126.726463585304,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026940271",
    "houseManageNo": "2026940271",
    "houseSecd": "11",
@@ -14492,6 +14450,69 @@
     "무순위·잔여세대",
     "수도권",
     "소량 공급"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910315",
+   "houseManageNo": "2026910315",
+   "houseSecd": "04",
+   "region": "경기",
+   "supply_kind": "무순위(사후)",
+   "name": "중앙하이츠 구성 플랫폼시티",
+   "builder": "마북동298의1번지일원가로주택정비사업조합",
+   "notice_date": "2026-12-09",
+   "apply_period": "2026-12-14 ~ 2026-12-14",
+   "announce_date": "2026-12-17",
+   "phone": "",
+   "apply_start": "2026-12-14",
+   "apply_end": "2026-12-14",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 용인시 기흥구 마북동 298-1번지 일원",
+   "total_units_text": "21세대",
+   "total_units": 21,
+   "contract_period": "2026-12-22 ~ 2026-12-22",
+   "homepage": "",
+   "move_in": "2028.06",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-14 ~ 2026-12-14"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9670A",
+     "total": 1
+    },
+    {
+     "type": "074.9857",
+     "total": 6
+    },
+    {
+     "type": "079.9780",
+     "total": 9
+    },
+    {
+     "type": "084.9932",
+     "total": 5
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gZRf8",
+   "hogangnono_name": "중앙하이츠구성플랫폼시티",
+   "lat": 37.2965888218872,
+   "lon": 127.117753986424,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
    ],
    "status": "upcoming"
   },
