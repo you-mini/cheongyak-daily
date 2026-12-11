@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-11 11:52 KST",
+ "updated_at": "2026-12-11 20:02 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 190,
+ "count": 193,
  "items": [
   {
    "pblancNo": "2026940227",
@@ -15184,6 +15184,95 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026000644",
+   "houseManageNo": "2026000644",
+   "houseSecd": "",
+   "region": "경기",
+   "house_kind": "국민",
+   "sale_kind": "분양주택",
+   "name": "시흥거모지구 A-10블록 공공분양주택(본청약)",
+   "builder": "(주)서희건설, 지평토건(주), (주)삼전건설",
+   "phone": "1600-1004",
+   "notice_date": "2026-12-11",
+   "apply_period": "2026-12-21 ~ 2027-01-05",
+   "announce_date": "2027-01-15",
+   "apply_start": "2026-12-21",
+   "apply_end": "2027-01-05",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000644&pblancNo=2026000644",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구내 A-10블록",
+   "total_units_text": "301세대",
+   "total_units": 301,
+   "contract_period": "2027-04-06 ~ 2027-04-08",
+   "homepage": "https://apply.lh.or.kr",
+   "move_in": "2030.04",
+   "schedule": [
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-21~2027-01-04",
+      "2026-12-21~2027-01-04",
+      "2026-12-21~2027-01-04"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-05",
+      "2027-01-05",
+      "2027-01-05"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "051.0000A",
+     "area": 73.3102,
+     "general": 3,
+     "special": 14,
+     "total": 17,
+     "price": 40534,
+     "price_per_pyeong": 2627
+    },
+    {
+     "type": "059.0000A",
+     "area": 84.313,
+     "general": 12,
+     "special": 36,
+     "total": 48,
+     "price": 46665,
+     "price_per_pyeong": 2615
+    },
+    {
+     "type": "059.0000B",
+     "area": 83.5936,
+     "general": 12,
+     "special": 33,
+     "total": 45,
+     "price": 47048,
+     "price_per_pyeong": 2636
+    }
+   ],
+   "prices": {
+    "051.0000A": 40534,
+    "059.0000A": 46665,
+    "059.0000B": 47048
+   },
+   "price_min": 40534,
+   "price_max": 47048,
+   "hogangnono_id": "f6Ma2",
+   "hogangnono_name": "시흥거모A-10블록",
+   "lat": 37.3422100684229,
+   "lon": 126.77512649151,
+   "score": 30,
+   "tags": [
+    "수도권",
+    "공공분양"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026000635",
    "houseManageNo": "2026000635",
    "houseSecd": "",
@@ -15620,6 +15709,198 @@
    "hogangnono_name": "e편한세상센텀리버루체",
    "lat": 35.2104164,
    "lon": 129.11906,
+   "score": 10,
+   "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000609",
+   "houseManageNo": "2026000609",
+   "houseSecd": "",
+   "region": "부산",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "대신 해모로 클래시움",
+   "builder": "(주)에이치제이중공업 건설부문",
+   "phone": "1899-5420",
+   "notice_date": "2026-12-11",
+   "apply_period": "2026-12-21 ~ 2026-12-23",
+   "announce_date": "2026-12-30",
+   "apply_start": "2026-12-21",
+   "apply_end": "2026-12-23",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000609&pblancNo=2026000609",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "부산광역시 서구 서대신동3가 662번지 일원",
+   "total_units_text": "258세대",
+   "total_units": 258,
+   "contract_period": "2027-01-11 ~ 2027-01-13",
+   "homepage": "https://대신해모로클래시움.com",
+   "move_in": "2029.03",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-21",
+      "2026-12-21"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-22",
+      "2026-12-22"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-23",
+      "2026-12-23"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.8200",
+     "area": 84.15,
+     "general": 16,
+     "special": 17,
+     "total": 33,
+     "price": 58200,
+     "price_per_pyeong": 3216
+    },
+    {
+     "type": "073.8600",
+     "area": 99.12,
+     "general": 12,
+     "special": 11,
+     "total": 23,
+     "price": 66800,
+     "price_per_pyeong": 2990
+    },
+    {
+     "type": "084.9400A",
+     "area": 110.96,
+     "general": 61,
+     "special": 75,
+     "total": 136,
+     "price": 76200,
+     "price_per_pyeong": 2966
+    },
+    {
+     "type": "084.9200B",
+     "area": 112.16,
+     "general": 20,
+     "special": 23,
+     "total": 43,
+     "price": 77400,
+     "price_per_pyeong": 3013
+    },
+    {
+     "type": "084.9600C",
+     "area": 112.75,
+     "general": 11,
+     "special": 12,
+     "total": 23,
+     "price": 77400,
+     "price_per_pyeong": 3012
+    }
+   ],
+   "prices": {
+    "059.8200": 58200,
+    "073.8600": 66800,
+    "084.9400A": 76200,
+    "084.9200B": 77400,
+    "084.9600C": 77400
+   },
+   "price_min": 58200,
+   "price_max": 77400,
+   "hogangnono_id": "faN05",
+   "hogangnono_name": "대신해모로클래시움",
+   "lat": 35.1140882,
+   "lon": 129.011453,
+   "score": 10,
+   "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000606",
+   "houseManageNo": "2026000606",
+   "houseSecd": "",
+   "region": "부산",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "양정엘리온",
+   "builder": "(주)온라이프건설",
+   "phone": "051-864-5177",
+   "notice_date": "2026-12-11",
+   "apply_period": "2026-12-21 ~ 2026-12-23",
+   "announce_date": "2026-12-31",
+   "apply_start": "2026-12-21",
+   "apply_end": "2026-12-23",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000606&pblancNo=2026000606",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "부산광역시 부산진구 양정동 320-1번지 일원(양정1가로구역가로주택정비사업)",
+   "total_units_text": "70세대",
+   "total_units": 70,
+   "contract_period": "2027-01-11 ~ 2027-01-13",
+   "homepage": "https://양정엘리온.com",
+   "move_in": "2027.03",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-21",
+      "2026-12-21"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-22",
+      "2026-12-22"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-23",
+      "2026-12-23"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9958A",
+     "area": 79.5641,
+     "general": 8,
+     "special": 10,
+     "total": 18,
+     "price": 50145,
+     "price_per_pyeong": 2763
+    },
+    {
+     "type": "059.8218B",
+     "area": 79.0513,
+     "general": 27,
+     "special": 25,
+     "total": 52,
+     "price": 50145,
+     "price_per_pyeong": 2771
+    }
+   ],
+   "prices": {
+    "059.9958A": 50145,
+    "059.8218B": 50145
+   },
+   "price_min": 50145,
+   "price_max": 50145,
+   "hogangnono_id": "g5w6d",
+   "hogangnono_name": "양정",
+   "lat": 35.1756504809502,
+   "lon": 129.074399132988,
    "score": 10,
    "tags": [],
    "status": "upcoming"
