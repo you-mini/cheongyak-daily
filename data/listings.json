@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-13 18:14 KST",
+ "updated_at": "2026-12-14 10:19 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 174,
+ "count": 173,
  "items": [
   {
    "pblancNo": "2026950094",
@@ -62,61 +62,6 @@
    "lon": 126.922932998353,
    "score": 20,
    "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940239",
-   "houseManageNo": "2026940239",
-   "houseSecd": "11",
-   "region": "경기",
-   "supply_kind": "임의공급",
-   "name": "이천 중리지구 B3블록 금성백조 예미지(3차)",
-   "builder": "(주)금성백조주택",
-   "notice_date": "2026-10-27",
-   "apply_period": "2026-10-29 ~ 2026-10-29",
-   "announce_date": "2026-11-03",
-   "phone": "",
-   "apply_start": "2026-10-29",
-   "apply_end": "2026-10-29",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940239&pblancNo=2026940239&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 이천시 중리지구 B3블록(중리동 518번지)",
-   "total_units_text": "15세대",
-   "total_units": 15,
-   "contract_period": "2026-11-04 ~ 2026-11-04",
-   "homepage": "",
-   "move_in": "2026.11",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-10-29 ~ 2026-10-29"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.7884A",
-     "price": 54700,
-     "total": 15,
-     "price_per_pyeong": 2133
-    }
-   ],
-   "prices": {
-    "084.7884A": 54700
-   },
-   "price_min": 54700,
-   "price_max": 54700,
-   "hogangnono_id": "gO701",
-   "hogangnono_name": "이천중리지구B-4",
-   "lat": 37.2698394,
-   "lon": 127.4417319,
-   "score": 50,
-   "tags": [
-    "무순위·잔여세대",
     "수도권"
    ],
    "status": "closed"
@@ -12127,7 +12072,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026940272",
@@ -12190,7 +12135,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910320",
@@ -12242,7 +12187,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910315",
@@ -12305,7 +12250,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910321",
@@ -12372,7 +12317,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026940270",
@@ -12433,7 +12378,7 @@
    "tags": [
     "무순위·잔여세대"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000547",
@@ -12556,7 +12501,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000595",
@@ -12649,7 +12594,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000619",
@@ -12745,7 +12690,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000618",
@@ -12848,7 +12793,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910314",
