@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-14 10:19 KST",
+ "updated_at": "2026-12-14 18:36 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 173,
+ "count": 174,
  "items": [
   {
    "pblancNo": "2026950094",
@@ -14022,6 +14022,66 @@
    "lat": 35.2123523,
    "lon": 126.8758721,
    "score": 10,
+   "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026850059",
+   "houseManageNo": "2026850059",
+   "houseSecd": "03",
+   "region": "부산",
+   "house_kind": "공공지원민간임대",
+   "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
+   "builder": "대방건설 주식회사",
+   "phone": "1688-9005",
+   "notice_date": "2026-12-14",
+   "apply_period": "2026-12-21 ~ 2026-12-22",
+   "announce_date": "2026-12-28",
+   "apply_start": "2026-12-21",
+   "apply_end": "2026-12-22",
+   "category": "other",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03",
+   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
+   "address": "부산광역시 강서구 범방동 2008번지",
+   "total_units_text": "75세대",
+   "total_units": 75,
+   "contract_period": "2026-12-29 ~ 2026-12-30",
+   "homepage": "http://www.detre-bg.co.kr/",
+   "move_in": "2027.12",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-21 ~ 2026-12-22"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "공공지원민간임대",
+     "area": 59.8947,
+     "total": 0
+    },
+    {
+     "type": "59A-1",
+     "price": 19380
+    },
+    {
+     "type": "59B-1",
+     "price": 19522
+    }
+   ],
+   "prices": {
+    "59A-1": 19380,
+    "59B-1": 19522
+   },
+   "price_min": 19380,
+   "price_max": 19522,
+   "hogangnono_id": "gIVfd",
+   "hogangnono_name": "부경경마공원역대방디에트르더리버(AP1BL)",
+   "lat": 35.15412,
+   "lon": 128.884962,
+   "score": 0,
    "tags": [],
    "status": "upcoming"
   }
