@@ -1,8 +1,264 @@
 {
- "updated_at": "2026-12-15 15:59 KST",
+ "updated_at": "2026-12-16 00:34 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 172,
+ "count": 174,
  "items": [
+  {
+   "pblancNo": "2026000373",
+   "houseManageNo": "2026000373",
+   "houseSecd": "",
+   "region": "서울",
+   "house_kind": "국민",
+   "sale_kind": "분양주택",
+   "name": "고덕강일지구 3단지 토지임대부(본청약)",
+   "builder": "에이치에스화성(주), (주)서해종합건설, 홍문종합건설(주)",
+   "phone": "1600-3456",
+   "notice_date": "2026-10-16",
+   "apply_period": "2026-10-26 ~ 2026-11-06",
+   "announce_date": "2026-11-26",
+   "apply_start": "2026-10-26",
+   "apply_end": "2026-11-06",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
+   "total_units_text": "1305세대",
+   "total_units": 1305,
+   "contract_period": "2027-03-22 ~ 2027-04-02",
+   "homepage": "https://www.i-sh.co.kr/main/index.do",
+   "move_in": "2027.05",
+   "schedule": [
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-10-26~2026-11-04",
+      "2026-11-05"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-11-06",
+      "2026-11-06"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "049.0000A",
+     "area": 72.54,
+     "general": 5,
+     "special": 18,
+     "total": 23,
+     "price": 30800,
+     "price_per_pyeong": 2078
+    },
+    {
+     "type": "049.0000B",
+     "area": 72.56,
+     "general": 2,
+     "special": 6,
+     "total": 8,
+     "price": 30800,
+     "price_per_pyeong": 2078
+    },
+    {
+     "type": "049.0000C",
+     "area": 72.19,
+     "general": 19,
+     "special": 74,
+     "total": 93,
+     "price": 31416,
+     "price_per_pyeong": 2119
+    },
+    {
+     "type": "049.0000D",
+     "area": 72.21,
+     "general": 3,
+     "special": 10,
+     "total": 13,
+     "price": 30800,
+     "price_per_pyeong": 2078
+    },
+    {
+     "type": "049.0000E",
+     "area": 72.32,
+     "general": 4,
+     "special": 20,
+     "total": 24,
+     "price": 30800,
+     "price_per_pyeong": 2078
+    },
+    {
+     "type": "049.0000F",
+     "area": 72.64,
+     "general": 14,
+     "special": 58,
+     "total": 72,
+     "price": 31724,
+     "price_per_pyeong": 2140
+    },
+    {
+     "type": "049.0000G",
+     "area": 72.05,
+     "general": 2,
+     "special": 5,
+     "total": 7,
+     "price": 31724,
+     "price_per_pyeong": 2140
+    },
+    {
+     "type": "049.0000H",
+     "area": 73.5,
+     "general": 8,
+     "special": 31,
+     "total": 39,
+     "price": 29567,
+     "price_per_pyeong": 1995
+    },
+    {
+     "type": "049.0000I",
+     "area": 73.26,
+     "general": 2,
+     "special": 7,
+     "total": 9,
+     "price": 31416,
+     "price_per_pyeong": 2119
+    },
+    {
+     "type": "049.0000J",
+     "area": 72.38,
+     "general": 2,
+     "special": 5,
+     "total": 7,
+     "price": 31416,
+     "price_per_pyeong": 2119
+    },
+    {
+     "type": "049.0000K",
+     "area": 72.24,
+     "general": 3,
+     "special": 11,
+     "total": 14,
+     "price": 30184,
+     "price_per_pyeong": 2036
+    },
+    {
+     "type": "059.0000A",
+     "area": 86.54,
+     "general": 6,
+     "special": 18,
+     "total": 24,
+     "price": 38670,
+     "price_per_pyeong": 2167
+    },
+    {
+     "type": "059.0000B",
+     "area": 86.76,
+     "general": 12,
+     "special": 48,
+     "total": 60,
+     "price": 39050,
+     "price_per_pyeong": 2188
+    },
+    {
+     "type": "059.0000C",
+     "area": 87.19,
+     "general": 1,
+     "special": 2,
+     "total": 3,
+     "price": 38670,
+     "price_per_pyeong": 2167
+    },
+    {
+     "type": "059.0000D",
+     "area": 87.19,
+     "general": 16,
+     "special": 60,
+     "total": 76,
+     "price": 39050,
+     "price_per_pyeong": 2188
+    },
+    {
+     "type": "059.0000E",
+     "area": 87.15,
+     "general": 9,
+     "special": 35,
+     "total": 44,
+     "price": 38670,
+     "price_per_pyeong": 2167
+    },
+    {
+     "type": "059.0000F",
+     "area": 86.66,
+     "general": 9,
+     "special": 37,
+     "total": 46,
+     "price": 37154,
+     "price_per_pyeong": 2082
+    },
+    {
+     "type": "059.0000G",
+     "area": 86.94,
+     "general": 25,
+     "special": 95,
+     "total": 120,
+     "price": 37912,
+     "price_per_pyeong": 2124
+    },
+    {
+     "type": "059.0000H",
+     "area": 86.56,
+     "general": 4,
+     "special": 20,
+     "total": 24,
+     "price": 37154,
+     "price_per_pyeong": 2082
+    },
+    {
+     "type": "059.0000I",
+     "area": 88.61,
+     "general": 1,
+     "special": 6,
+     "total": 7,
+     "price": 39050,
+     "price_per_pyeong": 2188
+    }
+   ],
+   "prices": {
+    "049.0000A": 30800,
+    "049.0000B": 30800,
+    "049.0000C": 31416,
+    "049.0000D": 30800,
+    "049.0000E": 30800,
+    "049.0000F": 31724,
+    "049.0000G": 31724,
+    "049.0000H": 29567,
+    "049.0000I": 31416,
+    "049.0000J": 31416,
+    "049.0000K": 30184,
+    "059.0000A": 38670,
+    "059.0000B": 39050,
+    "059.0000C": 38670,
+    "059.0000D": 39050,
+    "059.0000E": 38670,
+    "059.0000F": 37154,
+    "059.0000G": 37912,
+    "059.0000H": 37154,
+    "059.0000I": 39050
+   },
+   "price_min": 29567,
+   "price_max": 39050,
+   "hogangnono_id": "ghl91",
+   "hogangnono_name": "고덕강일3단지토지임대부분양",
+   "lat": 37.5723189852464,
+   "lon": 127.169826109274,
+   "score": 30,
+   "tags": [
+    "수도권"
+   ],
+   "status": "closed"
+  },
   {
    "pblancNo": "2026950094",
    "houseManageNo": "2026950094",
@@ -13911,6 +14167,117 @@
    "lat": 35.2123523,
    "lon": 126.8758721,
    "score": 10,
+   "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000634",
+   "houseManageNo": "2026000634",
+   "houseSecd": "",
+   "region": "전북",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "영등 해모로 에클라임",
+   "builder": "(주)에이치제이중공업 건설부문",
+   "phone": "063-831-6066",
+   "notice_date": "2026-12-16",
+   "apply_period": "2026-12-21 ~ 2026-12-23",
+   "announce_date": "2026-12-30",
+   "apply_start": "2026-12-21",
+   "apply_end": "2026-12-23",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "전북특별자치도 익산시 영등동 530-1번지",
+   "total_units_text": "393세대",
+   "total_units": 393,
+   "contract_period": "2027-01-11 ~ 2027-01-13",
+   "homepage": "https://영등해모로.com",
+   "move_in": "2030.03",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-21",
+      "2026-12-21"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2026-12-22",
+      "2026-12-22"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2026-12-23",
+      "2026-12-23"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "045.9917",
+     "area": 62.477,
+     "general": 22,
+     "special": 17,
+     "total": 39,
+     "price": 25400,
+     "price_per_pyeong": 1826
+    },
+    {
+     "type": "059.9620",
+     "area": 80.9288,
+     "general": 36,
+     "special": 45,
+     "total": 81,
+     "price": 34500,
+     "price_per_pyeong": 1902
+    },
+    {
+     "type": "075.9907",
+     "area": 102.1528,
+     "general": 29,
+     "special": 38,
+     "total": 67,
+     "price": 44400,
+     "price_per_pyeong": 1932
+    },
+    {
+     "type": "084.9530A",
+     "area": 113.7808,
+     "general": 76,
+     "special": 87,
+     "total": 163,
+     "price": 50700,
+     "price_per_pyeong": 1973
+    },
+    {
+     "type": "084.9935B",
+     "area": 113.1912,
+     "general": 20,
+     "special": 23,
+     "total": 43,
+     "price": 51000,
+     "price_per_pyeong": 1984
+    }
+   ],
+   "prices": {
+    "045.9917": 25400,
+    "059.9620": 34500,
+    "075.9907": 44400,
+    "084.9530A": 50700,
+    "084.9935B": 51000
+   },
+   "price_min": 25400,
+   "price_max": 51000,
+   "hogangnono_id": "gPbb2",
+   "hogangnono_name": "익산영등해모로에클라임",
+   "lat": 35.9502703,
+   "lon": 126.9670705,
+   "score": 0,
    "tags": [],
    "status": "upcoming"
   },
