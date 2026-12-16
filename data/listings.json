@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-16 18:34 KST",
+ "updated_at": "2026-12-17 04:37 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 174,
+ "count": 175,
  "items": [
   {
    "pblancNo": "2026000373",
@@ -14339,6 +14339,57 @@
    "lon": 128.884962,
    "score": 0,
    "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910324",
+   "houseManageNo": "2026910324",
+   "houseSecd": "04",
+   "region": "부산",
+   "supply_kind": "무순위(사후)",
+   "name": "두산위브더제니스 센트럴 사하",
+   "builder": "장림1구역주택재개발정비사업조합",
+   "notice_date": "2026-12-17",
+   "apply_period": "2026-12-22 ~ 2026-12-22",
+   "announce_date": "2026-12-28",
+   "phone": "",
+   "apply_start": "2026-12-22",
+   "apply_end": "2026-12-22",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910324&pblancNo=2026910324&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "부산광역시 사하구 장림로 199 (장림동 1154번지)",
+   "total_units_text": "1세대",
+   "total_units": 1,
+   "contract_period": "2027-01-05 ~ 2027-01-05",
+   "homepage": "",
+   "move_in": "2027.01",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-22 ~ 2026-12-22"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9557B",
+     "total": 1
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "dTK43",
+   "hogangnono_name": "두산위브더제니스센트럴사하",
+   "lat": 35.0834709,
+   "lon": 128.970285,
+   "score": 45,
+   "tags": [
+    "무순위·잔여세대",
+    "소량 공급"
+   ],
    "status": "upcoming"
   }
  ]
