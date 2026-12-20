@@ -1,264 +1,8 @@
 {
- "updated_at": "2026-12-20 08:59 KST",
+ "updated_at": "2026-12-21 00:26 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 181,
+ "count": 176,
  "items": [
-  {
-   "pblancNo": "2026000373",
-   "houseManageNo": "2026000373",
-   "houseSecd": "",
-   "region": "서울",
-   "house_kind": "국민",
-   "sale_kind": "분양주택",
-   "name": "고덕강일지구 3단지 토지임대부(본청약)",
-   "builder": "에이치에스화성(주), (주)서해종합건설, 홍문종합건설(주)",
-   "phone": "1600-3456",
-   "notice_date": "2026-10-16",
-   "apply_period": "2026-10-26 ~ 2026-11-06",
-   "announce_date": "2026-11-26",
-   "apply_start": "2026-10-26",
-   "apply_end": "2026-11-06",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000373&pblancNo=2026000373",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "서울특별시 강동구 강일동 174 일원(고덕강일공공주택지구 3단지)",
-   "total_units_text": "1305세대",
-   "total_units": 1305,
-   "contract_period": "2027-03-22 ~ 2027-04-02",
-   "homepage": "https://www.i-sh.co.kr/main/index.do",
-   "move_in": "2027.05",
-   "schedule": [
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-10-26~2026-11-04",
-      "2026-11-05"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-06",
-      "2026-11-06"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "049.0000A",
-     "area": 72.54,
-     "general": 5,
-     "special": 18,
-     "total": 23,
-     "price": 30800,
-     "price_per_pyeong": 2078
-    },
-    {
-     "type": "049.0000B",
-     "area": 72.56,
-     "general": 2,
-     "special": 6,
-     "total": 8,
-     "price": 30800,
-     "price_per_pyeong": 2078
-    },
-    {
-     "type": "049.0000C",
-     "area": 72.19,
-     "general": 19,
-     "special": 74,
-     "total": 93,
-     "price": 31416,
-     "price_per_pyeong": 2119
-    },
-    {
-     "type": "049.0000D",
-     "area": 72.21,
-     "general": 3,
-     "special": 10,
-     "total": 13,
-     "price": 30800,
-     "price_per_pyeong": 2078
-    },
-    {
-     "type": "049.0000E",
-     "area": 72.32,
-     "general": 4,
-     "special": 20,
-     "total": 24,
-     "price": 30800,
-     "price_per_pyeong": 2078
-    },
-    {
-     "type": "049.0000F",
-     "area": 72.64,
-     "general": 14,
-     "special": 58,
-     "total": 72,
-     "price": 31724,
-     "price_per_pyeong": 2140
-    },
-    {
-     "type": "049.0000G",
-     "area": 72.05,
-     "general": 2,
-     "special": 5,
-     "total": 7,
-     "price": 31724,
-     "price_per_pyeong": 2140
-    },
-    {
-     "type": "049.0000H",
-     "area": 73.5,
-     "general": 8,
-     "special": 31,
-     "total": 39,
-     "price": 29567,
-     "price_per_pyeong": 1995
-    },
-    {
-     "type": "049.0000I",
-     "area": 73.26,
-     "general": 2,
-     "special": 7,
-     "total": 9,
-     "price": 31416,
-     "price_per_pyeong": 2119
-    },
-    {
-     "type": "049.0000J",
-     "area": 72.38,
-     "general": 2,
-     "special": 5,
-     "total": 7,
-     "price": 31416,
-     "price_per_pyeong": 2119
-    },
-    {
-     "type": "049.0000K",
-     "area": 72.24,
-     "general": 3,
-     "special": 11,
-     "total": 14,
-     "price": 30184,
-     "price_per_pyeong": 2036
-    },
-    {
-     "type": "059.0000A",
-     "area": 86.54,
-     "general": 6,
-     "special": 18,
-     "total": 24,
-     "price": 38670,
-     "price_per_pyeong": 2167
-    },
-    {
-     "type": "059.0000B",
-     "area": 86.76,
-     "general": 12,
-     "special": 48,
-     "total": 60,
-     "price": 39050,
-     "price_per_pyeong": 2188
-    },
-    {
-     "type": "059.0000C",
-     "area": 87.19,
-     "general": 1,
-     "special": 2,
-     "total": 3,
-     "price": 38670,
-     "price_per_pyeong": 2167
-    },
-    {
-     "type": "059.0000D",
-     "area": 87.19,
-     "general": 16,
-     "special": 60,
-     "total": 76,
-     "price": 39050,
-     "price_per_pyeong": 2188
-    },
-    {
-     "type": "059.0000E",
-     "area": 87.15,
-     "general": 9,
-     "special": 35,
-     "total": 44,
-     "price": 38670,
-     "price_per_pyeong": 2167
-    },
-    {
-     "type": "059.0000F",
-     "area": 86.66,
-     "general": 9,
-     "special": 37,
-     "total": 46,
-     "price": 37154,
-     "price_per_pyeong": 2082
-    },
-    {
-     "type": "059.0000G",
-     "area": 86.94,
-     "general": 25,
-     "special": 95,
-     "total": 120,
-     "price": 37912,
-     "price_per_pyeong": 2124
-    },
-    {
-     "type": "059.0000H",
-     "area": 86.56,
-     "general": 4,
-     "special": 20,
-     "total": 24,
-     "price": 37154,
-     "price_per_pyeong": 2082
-    },
-    {
-     "type": "059.0000I",
-     "area": 88.61,
-     "general": 1,
-     "special": 6,
-     "total": 7,
-     "price": 39050,
-     "price_per_pyeong": 2188
-    }
-   ],
-   "prices": {
-    "049.0000A": 30800,
-    "049.0000B": 30800,
-    "049.0000C": 31416,
-    "049.0000D": 30800,
-    "049.0000E": 30800,
-    "049.0000F": 31724,
-    "049.0000G": 31724,
-    "049.0000H": 29567,
-    "049.0000I": 31416,
-    "049.0000J": 31416,
-    "049.0000K": 30184,
-    "059.0000A": 38670,
-    "059.0000B": 39050,
-    "059.0000C": 38670,
-    "059.0000D": 39050,
-    "059.0000E": 38670,
-    "059.0000F": 37154,
-    "059.0000G": 37912,
-    "059.0000H": 37154,
-    "059.0000I": 39050
-   },
-   "price_min": 29567,
-   "price_max": 39050,
-   "hogangnono_id": "ghl91",
-   "hogangnono_name": "고덕강일3단지토지임대부분양",
-   "lat": 37.5723189852464,
-   "lon": 127.169826109274,
-   "score": 30,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
   {
    "pblancNo": "2026000531",
    "houseManageNo": "2026000531",
@@ -345,770 +89,6 @@
    "tags": [
     "수도권",
     "공공분양"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000532",
-   "houseManageNo": "2026000532",
-   "houseSecd": "",
-   "region": "인천",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "계양신도시 카이브 유보라(AC4BL)",
-   "builder": "(주)반도건설",
-   "phone": "1800-0320",
-   "notice_date": "2026-10-23",
-   "apply_period": "2026-11-02 ~ 2026-11-04",
-   "announce_date": "2026-11-11",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-04",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000532&pblancNo=2026000532",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "인천광역시 계양구 동양동 420-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC4블록)",
-   "total_units_text": "496세대",
-   "total_units": 496,
-   "contract_period": "2026-11-23 ~ 2026-11-25",
-   "homepage": "https://www.gy-bando.com",
-   "move_in": "2029.08",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-03",
-      "2026-11-03"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-04",
-      "2026-11-04"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.3473A",
-     "area": 110.5518,
-     "general": 56,
-     "special": 129,
-     "total": 185,
-     "price": 82200,
-     "price_per_pyeong": 3222
-    },
-    {
-     "type": "084.6971B",
-     "area": 111.0102,
-     "general": 25,
-     "special": 56,
-     "total": 81,
-     "price": 80900,
-     "price_per_pyeong": 3158
-    },
-    {
-     "type": "084.8175C",
-     "area": 111.168,
-     "general": 9,
-     "special": 16,
-     "total": 25,
-     "price": 81000,
-     "price_per_pyeong": 3157
-    },
-    {
-     "type": "084.5968D",
-     "area": 110.8788,
-     "general": 27,
-     "special": 57,
-     "total": 84,
-     "price": 80800,
-     "price_per_pyeong": 3157
-    },
-    {
-     "type": "084.9714E",
-     "area": 111.3698,
-     "general": 6,
-     "special": 15,
-     "total": 21,
-     "price": 81450,
-     "price_per_pyeong": 3169
-    },
-    {
-     "type": "093.7413A",
-     "area": 122.8642,
-     "general": 44,
-     "special": 7,
-     "total": 51,
-     "price": 90500,
-     "price_per_pyeong": 3191
-    },
-    {
-     "type": "093.8537B",
-     "area": 123.0116,
-     "general": 44,
-     "special": 5,
-     "total": 49,
-     "price": 90600,
-     "price_per_pyeong": 3191
-    }
-   ],
-   "prices": {
-    "084.3473A": 82200,
-    "084.6971B": 80900,
-    "084.8175C": 81000,
-    "084.5968D": 80800,
-    "084.9714E": 81450,
-    "093.7413A": 90500,
-    "093.8537B": 90600
-   },
-   "price_min": 80800,
-   "price_max": 90600,
-   "hogangnono_id": "gWL7d",
-   "hogangnono_name": "계양신도시카이브유보라AC4BL",
-   "lat": 37.5536101,
-   "lon": 126.7613487,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000530",
-   "houseManageNo": "2026000530",
-   "houseSecd": "",
-   "region": "인천",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "계양신도시 카이브 유보라(AC3BL)",
-   "builder": "(주)반도건설",
-   "phone": "1800-0320",
-   "notice_date": "2026-10-23",
-   "apply_period": "2026-11-02 ~ 2026-11-04",
-   "announce_date": "2026-11-10",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-04",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000530&pblancNo=2026000530",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "인천광역시 계양구 동양동 458-3번지 일원 (인천계양 테크노밸리 공공주택지구 AC3블록)",
-   "total_units_text": "614세대",
-   "total_units": 614,
-   "contract_period": "2026-11-23 ~ 2026-11-25",
-   "homepage": "https://www.gy-bando.com",
-   "move_in": "2029.08",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-03",
-      "2026-11-03"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-04",
-      "2026-11-04"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.3473A",
-     "area": 110.7786,
-     "general": 70,
-     "special": 159,
-     "total": 229,
-     "price": 82600,
-     "price_per_pyeong": 3237
-    },
-    {
-     "type": "084.6971B",
-     "area": 111.238,
-     "general": 22,
-     "special": 57,
-     "total": 79,
-     "price": 81300,
-     "price_per_pyeong": 3173
-    },
-    {
-     "type": "084.8175C",
-     "area": 111.3961,
-     "general": 10,
-     "special": 16,
-     "total": 26,
-     "price": 81400,
-     "price_per_pyeong": 3173
-    },
-    {
-     "type": "084.5968D",
-     "area": 111.1063,
-     "general": 39,
-     "special": 86,
-     "total": 125,
-     "price": 81200,
-     "price_per_pyeong": 3173
-    },
-    {
-     "type": "084.9714E",
-     "area": 111.5982,
-     "general": 11,
-     "special": 18,
-     "total": 29,
-     "price": 81850,
-     "price_per_pyeong": 3184
-    },
-    {
-     "type": "092.1964A",
-     "area": 121.0873,
-     "general": 31,
-     "special": 5,
-     "total": 36,
-     "price": 91200,
-     "price_per_pyeong": 3270
-    },
-    {
-     "type": "093.7413A",
-     "area": 123.1163,
-     "general": 31,
-     "special": 5,
-     "total": 36,
-     "price": 90900,
-     "price_per_pyeong": 3206
-    },
-    {
-     "type": "093.8537B",
-     "area": 123.2639,
-     "general": 47,
-     "special": 7,
-     "total": 54,
-     "price": 91000,
-     "price_per_pyeong": 3205
-    }
-   ],
-   "prices": {
-    "084.3473A": 82600,
-    "084.6971B": 81300,
-    "084.8175C": 81400,
-    "084.5968D": 81200,
-    "084.9714E": 81850,
-    "092.1964A": 91200,
-    "093.7413A": 90900,
-    "093.8537B": 91000
-   },
-   "price_min": 81200,
-   "price_max": 91200,
-   "hogangnono_id": "gVz60",
-   "hogangnono_name": "계양신도시카이브유보라AC3BL",
-   "lat": 37.5546865,
-   "lon": 126.7530041,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000518",
-   "houseManageNo": "2026000518",
-   "houseSecd": "",
-   "region": "경기",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "GTX운정중앙역 시티프라디움 4단지(후속사업)",
-   "builder": "주식회사 시티건설, 주식회사 시티, 주식회사 시티종합건설",
-   "phone": "1899-6995",
-   "notice_date": "2026-10-23",
-   "apply_period": "2026-11-02 ~ 2026-11-04",
-   "announce_date": "2026-11-11",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-04",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000518&pblancNo=2026000518",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 파주시 파주운정3지구 주상복합 4블록(경기도 파주시 동패동 400-7번지 일원)",
-   "total_units_text": "358세대",
-   "total_units": 358,
-   "contract_period": "2026-11-25 ~ 2026-11-29",
-   "homepage": "https://www.gtx운정중앙역시티프라디움.com",
-   "move_in": "2030.07",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-11-02",
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-03",
-      "2026-11-03",
-      "2026-11-03"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-04",
-      "2026-11-04",
-      "2026-11-04"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "060.9995",
-     "area": 84.8223,
-     "general": 33,
-     "special": 59,
-     "total": 92,
-     "price": 60100,
-     "price_per_pyeong": 3257
-    },
-    {
-     "type": "084.9594",
-     "area": 114.9317,
-     "general": 95,
-     "special": 171,
-     "total": 266,
-     "price": 81400,
-     "price_per_pyeong": 3167
-    }
-   ],
-   "prices": {
-    "060.9995": 60100,
-    "084.9594": 81400
-   },
-   "price_min": 60100,
-   "price_max": 81400,
-   "hogangnono_id": "gYX01",
-   "hogangnono_name": "GTX운정중앙역시티프라디움4BL",
-   "lat": 37.7151232,
-   "lon": 126.7257669,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000517",
-   "houseManageNo": "2026000517",
-   "houseSecd": "",
-   "region": "경기",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "GTX운정중앙역 시티프라디움 3단지(후속사업)",
-   "builder": "주식회사 시티건설, 주식회사 시티, 주식회사 시티종합건설",
-   "phone": "1899-6995",
-   "notice_date": "2026-10-23",
-   "apply_period": "2026-11-02 ~ 2026-11-04",
-   "announce_date": "2026-11-10",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-04",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000517&pblancNo=2026000517",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 파주시 파주운정3지구 주상복합 3블록(경기도 파주시 동패동 1673번지 일원)",
-   "total_units_text": "337세대",
-   "total_units": 337,
-   "contract_period": "2026-11-25 ~ 2026-11-29",
-   "homepage": "https://www.gtx운정중앙역시티프라디움.com",
-   "move_in": "2030.07",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-11-02",
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-03",
-      "2026-11-03",
-      "2026-11-03"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-04",
-      "2026-11-04",
-      "2026-11-04"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "060.9995",
-     "area": 83.0332,
-     "general": 12,
-     "special": 21,
-     "total": 33,
-     "price": 58900,
-     "price_per_pyeong": 3192
-    },
-    {
-     "type": "084.9594",
-     "area": 112.4399,
-     "general": 29,
-     "special": 48,
-     "total": 77,
-     "price": 79800,
-     "price_per_pyeong": 3105
-    },
-    {
-     "type": "084.4998",
-     "area": 114.2095,
-     "general": 31,
-     "special": 55,
-     "total": 86,
-     "price": 79400,
-     "price_per_pyeong": 3106
-    },
-    {
-     "type": "088.5023",
-     "area": 116.828,
-     "general": 55,
-     "special": 7,
-     "total": 62,
-     "price": 84100,
-     "price_per_pyeong": 3141
-    },
-    {
-     "type": "115.3141",
-     "area": 151.5064,
-     "general": 69,
-     "special": 10,
-     "total": 79,
-     "price": 99400,
-     "price_per_pyeong": 2850
-    }
-   ],
-   "prices": {
-    "060.9995": 58900,
-    "084.9594": 79800,
-    "084.4998": 79400,
-    "088.5023": 84100,
-    "115.3141": 99400
-   },
-   "price_min": 58900,
-   "price_max": 99400,
-   "hogangnono_id": "gGK27",
-   "hogangnono_name": "GTX운정중앙역시티프라디움3BL",
-   "lat": 37.7164095,
-   "lon": 126.7258038,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000496",
-   "houseManageNo": "2026000496",
-   "houseSecd": "",
-   "region": "인천",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "청라 아크원 푸르지오",
-   "builder": "(주)대우건설",
-   "phone": "1551-6881",
-   "notice_date": "2026-10-22",
-   "apply_period": "2026-11-02 ~ 2026-11-04",
-   "announce_date": "2026-11-10",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-04",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000496&pblancNo=2026000496",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "인천광역시 서해구 청라동 86-1번지 (청라국제업무단지 M5BL)",
-   "total_units_text": "868세대",
-   "total_units": 868,
-   "contract_period": "2026-11-22 ~ 2026-11-24",
-   "homepage": "https://www.arkone-prugio.com",
-   "move_in": "2031.08",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-03",
-      "2026-11-03"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-04",
-      "2026-11-04"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.9443A",
-     "area": 122.2119,
-     "general": 58,
-     "special": 190,
-     "total": 248,
-     "price": 92070,
-     "price_per_pyeong": 3583
-    },
-    {
-     "type": "084.9210B",
-     "area": 121.6639,
-     "general": 40,
-     "special": 84,
-     "total": 124,
-     "price": 90050,
-     "price_per_pyeong": 3505
-    },
-    {
-     "type": "084.8592C",
-     "area": 120.2914,
-     "general": 26,
-     "special": 98,
-     "total": 124,
-     "price": 90880,
-     "price_per_pyeong": 3540
-    },
-    {
-     "type": "084.9540D",
-     "area": 121.9069,
-     "general": 36,
-     "special": 88,
-     "total": 124,
-     "price": 90520,
-     "price_per_pyeong": 3522
-    },
-    {
-     "type": "103.8518A",
-     "area": 147.0448,
-     "general": 95,
-     "special": 29,
-     "total": 124,
-     "price": 117100,
-     "price_per_pyeong": 3728
-    },
-    {
-     "type": "103.9916B",
-     "area": 148.2,
-     "general": 99,
-     "special": 25,
-     "total": 124,
-     "price": 116340,
-     "price_per_pyeong": 3698
-    }
-   ],
-   "prices": {
-    "084.9443A": 92070,
-    "084.9210B": 90050,
-    "084.8592C": 90880,
-    "084.9540D": 90520,
-    "103.8518A": 117100,
-    "103.9916B": 116340
-   },
-   "price_min": 90050,
-   "price_max": 117100,
-   "hogangnono_id": "gTa64",
-   "hogangnono_name": "청라아크원푸르지오",
-   "lat": 37.5363534,
-   "lon": 126.619928,
-   "score": 20,
-   "tags": [
-    "수도권"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026000502",
-   "houseManageNo": "2026000502",
-   "houseSecd": "",
-   "region": "경기",
-   "house_kind": "민영",
-   "sale_kind": "분양주택",
-   "name": "화성 향남 롯데캐슬 시그니처",
-   "builder": "롯데건설(주)",
-   "phone": "1551-1542",
-   "notice_date": "2026-10-21",
-   "apply_period": "2026-11-02 ~ 2026-11-04",
-   "announce_date": "2026-11-10",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-04",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000502&pblancNo=2026000502",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 화성시 만세구 향남읍 상신리 산 13-13 일원",
-   "total_units_text": "1542세대",
-   "total_units": 1542,
-   "contract_period": "2026-11-23 ~ 2026-11-25",
-   "homepage": "https://www.hwaseong-lottecastlesignature.com",
-   "move_in": "2029.12",
-   "schedule": [
-    {
-     "label": "특별공급",
-     "dates": [
-      "2026-11-02",
-      "2026-11-02"
-     ]
-    },
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-03",
-      "2026-11-03"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-04",
-      "2026-11-04"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "084.3522A",
-     "area": 109.7246,
-     "general": 132,
-     "special": 159,
-     "total": 291,
-     "price": 53600,
-     "price_per_pyeong": 2101
-    },
-    {
-     "type": "084.4355B",
-     "area": 110.1662,
-     "general": 64,
-     "special": 72,
-     "total": 136,
-     "price": 54300,
-     "price_per_pyeong": 2126
-    },
-    {
-     "type": "084.1443C",
-     "area": 109.6685,
-     "general": 187,
-     "special": 225,
-     "total": 412,
-     "price": 53500,
-     "price_per_pyeong": 2102
-    },
-    {
-     "type": "084.4447D",
-     "area": 110.41,
-     "general": 40,
-     "special": 49,
-     "total": 89,
-     "price": 53900,
-     "price_per_pyeong": 2110
-    },
-    {
-     "type": "084.5473E",
-     "area": 111.0317,
-     "general": 136,
-     "special": 165,
-     "total": 301,
-     "price": 54200,
-     "price_per_pyeong": 2119
-    },
-    {
-     "type": "084.8194F",
-     "area": 111.7563,
-     "general": 38,
-     "special": 45,
-     "total": 83,
-     "price": 54600,
-     "price_per_pyeong": 2128
-    },
-    {
-     "type": "084.3216G",
-     "area": 111.2509,
-     "general": 8,
-     "special": 11,
-     "total": 19,
-     "price": 53200,
-     "price_per_pyeong": 2086
-    },
-    {
-     "type": "102.6403",
-     "area": 134.7897,
-     "general": 49,
-     "special": 7,
-     "total": 56,
-     "price": 64000,
-     "price_per_pyeong": 2061
-    },
-    {
-     "type": "112.1044",
-     "area": 144.8816,
-     "general": 69,
-     "special": 9,
-     "total": 78,
-     "price": 67800,
-     "price_per_pyeong": 1999
-    },
-    {
-     "type": "120.3418",
-     "area": 156.6758,
-     "general": 68,
-     "special": 9,
-     "total": 77,
-     "price": 72700,
-     "price_per_pyeong": 1997
-    }
-   ],
-   "prices": {
-    "084.3522A": 53600,
-    "084.4355B": 54300,
-    "084.1443C": 53500,
-    "084.4447D": 53900,
-    "084.5473E": 54200,
-    "084.8194F": 54600,
-    "084.3216G": 53200,
-    "102.6403": 64000,
-    "112.1044": 67800,
-    "120.3418": 72700
-   },
-   "price_min": 53200,
-   "price_max": 72700,
-   "hogangnono_id": "gS7e5",
-   "hogangnono_name": "화성향남롯데캐슬시그니처",
-   "lat": 37.0971939,
-   "lon": 126.9073995,
-   "score": 20,
-   "tags": [
-    "수도권"
    ],
    "status": "closed"
   },
@@ -14293,6 +13273,75 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026940275",
+   "houseManageNo": "2026940275",
+   "houseSecd": "11",
+   "region": "경기",
+   "supply_kind": "임의공급",
+   "name": "고촌센트럴자이(15차)",
+   "builder": "(주)일레븐건설",
+   "notice_date": "2026-12-21",
+   "apply_period": "2026-12-23 ~ 2026-12-23",
+   "announce_date": "2026-12-29",
+   "phone": "",
+   "apply_start": "2026-12-23",
+   "apply_end": "2026-12-23",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275&houseSecd=11",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 김포시 고촌읍 신곡리 김포신곡6지구 도시개발사업구역 A3BL",
+   "total_units_text": "9세대",
+   "total_units": 9,
+   "contract_period": "2026-12-31 ~ 2026-12-31",
+   "homepage": "",
+   "move_in": "2027.08",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-23 ~ 2026-12-23"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9109A",
+     "price": 75840,
+     "total": 4,
+     "price_per_pyeong": 2953
+    },
+    {
+     "type": "084.3506B",
+     "price": 74520,
+     "total": 3,
+     "price_per_pyeong": 2921
+    },
+    {
+     "type": "105.9852",
+     "price": 93780,
+     "total": 2,
+     "price_per_pyeong": 2925
+    }
+   ],
+   "prices": {
+    "084.9109A": 75840,
+    "084.3506B": 74520,
+    "105.9852": 93780
+   },
+   "price_min": 74520,
+   "price_max": 93780,
+   "hogangnono_id": "dAl40",
+   "hogangnono_name": "고촌센트럴자이",
+   "lat": 37.5916015,
+   "lon": 126.76277,
+   "score": 50,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026910323",
    "houseManageNo": "2026910323",
    "houseSecd": "04",
@@ -15121,6 +14170,149 @@
    "lon": 127.4324311,
    "score": 0,
    "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000613",
+   "houseManageNo": "2026000613",
+   "houseSecd": "",
+   "region": "서울",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "장안 솔렌시아 아파트",
+   "builder": "솔렌시아종합건설 주식회사",
+   "phone": "02-2245-5600",
+   "notice_date": "2026-12-21",
+   "apply_period": "2026-12-31 ~ 2027-01-06",
+   "announce_date": "2027-01-12",
+   "apply_start": "2026-12-31",
+   "apply_end": "2027-01-06",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 동대문구 장안동 330.-6,10번지",
+   "total_units_text": "39세대",
+   "total_units": 39,
+   "contract_period": "2027-01-24 ~ 2027-01-26",
+   "homepage": "https://www.장안솔렌시아아파트.com",
+   "move_in": "2027.01",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-31",
+      "2026-12-31"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2027-01-04",
+      "2027-01-05"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-06",
+      "2027-01-06"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "054.0800",
+     "area": 73.6628,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 80700,
+     "price_per_pyeong": 4933
+    },
+    {
+     "type": "055.1600",
+     "area": 76.3483,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 78700,
+     "price_per_pyeong": 4717
+    },
+    {
+     "type": "058.9300A",
+     "area": 79.7317,
+     "general": 3,
+     "special": 9,
+     "total": 12,
+     "price": 86700,
+     "price_per_pyeong": 4864
+    },
+    {
+     "type": "058.8300B",
+     "area": 79.7282,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 81700,
+     "price_per_pyeong": 4591
+    },
+    {
+     "type": "058.5000C",
+     "area": 79.221,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 81700,
+     "price_per_pyeong": 4617
+    },
+    {
+     "type": "059.6300A",
+     "area": 82.5001,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 79700,
+     "price_per_pyeong": 4418
+    },
+    {
+     "type": "059.6200B",
+     "area": 82.4706,
+     "general": 4,
+     "special": 7,
+     "total": 11,
+     "price": 87200,
+     "price_per_pyeong": 4835
+    },
+    {
+     "type": "059.1600C",
+     "area": 80.1183,
+     "general": 6,
+     "special": 5,
+     "total": 11,
+     "price": 87200,
+     "price_per_pyeong": 4873
+    }
+   ],
+   "prices": {
+    "054.0800": 80700,
+    "055.1600": 78700,
+    "058.9300A": 86700,
+    "058.8300B": 81700,
+    "058.5000C": 81700,
+    "059.6300A": 79700,
+    "059.6200B": 87200,
+    "059.1600C": 87200
+   },
+   "price_min": 78700,
+   "price_max": 87200,
+   "hogangnono_id": "h1Jb3",
+   "hogangnono_name": "장안솔렌시아",
+   "lat": 37.572751,
+   "lon": 127.07348,
+   "score": 30,
+   "tags": [
+    "수도권"
+   ],
    "status": "upcoming"
   }
  ]
