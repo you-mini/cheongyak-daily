@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-22 11:48 KST",
+ "updated_at": "2026-12-23 02:08 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 177,
+ "count": 180,
  "items": [
   {
    "pblancNo": "2026000531",
@@ -13256,6 +13256,124 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026930052",
+   "houseManageNo": "2026930052",
+   "houseSecd": "06",
+   "region": "경기",
+   "supply_kind": "불법행위 재공급",
+   "name": "평택지제역자이",
+   "builder": "교보자산신탁(주)",
+   "notice_date": "2026-12-23",
+   "apply_period": "2026-12-28 ~ 2026-12-28",
+   "announce_date": "2027-01-04",
+   "phone": "",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-28",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930052&pblancNo=2026930052&houseSecd=06",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 평택시 지제동삭3로 11(영신지구 도시개발사업구역 A3BL)",
+   "total_units_text": "1세대",
+   "total_units": 1,
+   "contract_period": "2027-01-12 ~ 2027-01-12",
+   "homepage": "",
+   "move_in": "2027.03",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-28"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9807B",
+     "area": 111.0872,
+     "general": 0,
+     "special": 1,
+     "total": 1,
+     "price": 48680,
+     "price_per_pyeong": 1894
+    }
+   ],
+   "prices": {
+    "084.9807B": 48680
+   },
+   "price_min": 48680,
+   "price_max": 48680,
+   "hogangnono_id": "dZic7",
+   "hogangnono_name": "평택지제역자이",
+   "lat": 37.0175078,
+   "lon": 127.080957,
+   "score": 60,
+   "tags": [
+    "무순위·잔여세대",
+    "최초 분양가 재공급",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910327",
+   "houseManageNo": "2026910327",
+   "houseSecd": "04",
+   "region": "서울",
+   "supply_kind": "무순위(사후)",
+   "name": "해링턴 플레이스 문래",
+   "builder": "우리자산신탁 주식회사",
+   "notice_date": "2026-12-23",
+   "apply_period": "2026-12-28 ~ 2026-12-28",
+   "announce_date": "2027-01-04",
+   "phone": "",
+   "apply_start": "2026-12-28",
+   "apply_end": "2026-12-28",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910327&pblancNo=2026910327&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 영등포구 문래동3가 27-1번지 일원",
+   "total_units_text": "128세대",
+   "total_units": 128,
+   "contract_period": "2027-01-09 ~ 2027-01-09",
+   "homepage": "",
+   "move_in": "2030.03",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-28 ~ 2026-12-28"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9409A",
+     "total": 56
+    },
+    {
+     "type": "084.9708B",
+     "total": 33
+    },
+    {
+     "type": "084.9894C",
+     "total": 39
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gNSc8",
+   "hogangnono_name": "해링턴플레이스문래",
+   "lat": 37.5189986713878,
+   "lon": 126.900122673638,
+   "score": 60,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026910326",
    "houseManageNo": "2026910326",
    "houseSecd": "04",
@@ -14316,6 +14434,102 @@
    "hogangnono_name": "장안솔렌시아",
    "lat": 37.572751,
    "lon": 127.07348,
+   "score": 30,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000651",
+   "houseManageNo": "2026000651",
+   "houseSecd": "",
+   "region": "서울",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "영등포자이 디그니티(조합원 취소분)",
+   "builder": "지에스건설 주식회사",
+   "phone": "02-2052-0180",
+   "notice_date": "2026-12-23",
+   "apply_period": "2027-01-04 ~ 2027-01-06",
+   "announce_date": "2027-01-12",
+   "apply_start": "2027-01-04",
+   "apply_end": "2027-01-06",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000651&pblancNo=2026000651",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 영등포구 양평동1가 265-1 일원",
+   "total_units_text": "4세대",
+   "total_units": 4,
+   "contract_period": "2027-01-25 ~ 2027-01-27",
+   "homepage": "https://xi.co.kr/ydp",
+   "move_in": "2027.01",
+   "schedule": [
+    {
+     "label": "1순위",
+     "dates": [
+      "2027-01-04",
+      "2027-01-05"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-06",
+      "2027-01-06"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9921A",
+     "area": 80.5214,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 183400,
+     "price_per_pyeong": 10106
+    },
+    {
+     "type": "059.9318C",
+     "area": 80.6452,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 183400,
+     "price_per_pyeong": 10116
+    },
+    {
+     "type": "084.9087A",
+     "area": 112.9362,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 239400,
+     "price_per_pyeong": 9321
+    },
+    {
+     "type": "084.8353B",
+     "area": 113.2574,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 234600,
+     "price_per_pyeong": 9142
+    }
+   ],
+   "prices": {
+    "059.9921A": 183400,
+    "059.9318C": 183400,
+    "084.9087A": 239400,
+    "084.8353B": 234600
+   },
+   "price_min": 183400,
+   "price_max": 239400,
+   "hogangnono_id": "fCV09",
+   "hogangnono_name": "영등포자이디그니티",
+   "lat": 37.5248083,
+   "lon": 126.886891,
    "score": 30,
    "tags": [
     "수도권"
