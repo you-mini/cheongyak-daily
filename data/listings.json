@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-23 10:32 KST",
+ "updated_at": "2026-12-24 01:52 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 180,
+ "count": 182,
  "items": [
   {
    "pblancNo": "2026000531",
@@ -14295,6 +14295,137 @@
    "lon": 127.4324311,
    "score": 0,
    "tags": [],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026930054",
+   "houseManageNo": "2026930054",
+   "houseSecd": "06",
+   "region": "서울",
+   "supply_kind": "불법행위 재공급",
+   "name": "동작 보라매역 프리센트",
+   "builder": "대신자산신탁 주식회사",
+   "notice_date": "2026-12-24",
+   "apply_period": "2026-12-29 ~ 2026-12-30",
+   "announce_date": "2027-01-05",
+   "phone": "",
+   "apply_start": "2026-12-29",
+   "apply_end": "2026-12-30",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930054&pblancNo=2026930054&houseSecd=06",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 동작구 신대방동 377-1",
+   "total_units_text": "2세대",
+   "total_units": 2,
+   "contract_period": "2027-01-19 ~ 2027-01-21",
+   "homepage": "",
+   "move_in": "2027.01",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2026-12-29"
+     ]
+    },
+    {
+     "label": "일반공급",
+     "dates": [
+      "2026-12-30"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "042.7600C",
+     "area": 69.867,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 66100,
+     "price_per_pyeong": 5110
+    },
+    {
+     "type": "043.2110D",
+     "area": 70.6039,
+     "general": 0,
+     "special": 1,
+     "total": 1,
+     "price": 68700,
+     "price_per_pyeong": 5256
+    }
+   ],
+   "prices": {
+    "042.7600C": 66100,
+    "043.2110D": 68700
+   },
+   "price_min": 66100,
+   "price_max": 68700,
+   "hogangnono_id": "gyQc5",
+   "hogangnono_name": "동작보라매역프리센트",
+   "lat": 37.4980154419779,
+   "lon": 126.920663856201,
+   "score": 75,
+   "tags": [
+    "무순위·잔여세대",
+    "최초 분양가 재공급",
+    "수도권",
+    "소량 공급"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026950104",
+   "houseManageNo": "2026950104",
+   "houseSecd": "02",
+   "region": "서울",
+   "house_kind": "오피스텔",
+   "name": "선유 노블레르",
+   "builder": "노블레르",
+   "phone": "1668-1252",
+   "notice_date": "2026-12-24",
+   "apply_period": "2026-12-29 ~ 2027-01-05",
+   "announce_date": "2027-01-08",
+   "apply_start": "2026-12-29",
+   "apply_end": "2027-01-05",
+   "category": "other",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950104&pblancNo=2026950104&houseSecd=02",
+   "apply_url": "https://www.applyhome.co.kr/ap/apb/reqst/selectSubscrtReqstUOMainView.do",
+   "address": "서울특별시 영등포구 양평동6가 2-1",
+   "total_units_text": "6세대",
+   "total_units": 6,
+   "contract_period": "2027-01-11 ~ 2027-01-13",
+   "homepage": "https://www.선유노블레르.com",
+   "move_in": "2027.01",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2026-12-29 ~ 2027-01-05"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "A",
+     "area": 49.37,
+     "total": 6,
+     "price": 59670,
+     "price_per_pyeong": 3995
+    }
+   ],
+   "prices": {
+    "A": 59670
+   },
+   "price_min": 59670,
+   "price_max": 59670,
+   "hogangnono_id": "fdO10",
+   "hogangnono_name": "선유노블레르",
+   "lat": 37.5406301872632,
+   "lon": 126.890284095001,
+   "score": 20,
+   "tags": [
+    "수도권"
+   ],
    "status": "upcoming"
   },
   {
