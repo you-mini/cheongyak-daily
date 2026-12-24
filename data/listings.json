@@ -1,97 +1,8 @@
 {
- "updated_at": "2026-12-24 10:39 KST",
+ "updated_at": "2026-12-25 01:46 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 182,
+ "count": 184,
  "items": [
-  {
-   "pblancNo": "2026000531",
-   "houseManageNo": "2026000531",
-   "houseSecd": "",
-   "region": "경기",
-   "house_kind": "국민",
-   "sale_kind": "분양주택",
-   "name": "시흥거모지구 S-1블록 공공분양(본청약)",
-   "builder": "씨에이이앤씨주식회사",
-   "phone": "1600-1004",
-   "notice_date": "2026-10-23",
-   "apply_period": "2026-11-02 ~ 2026-11-17",
-   "announce_date": "2026-11-26",
-   "apply_start": "2026-11-02",
-   "apply_end": "2026-11-17",
-   "category": "apt",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000531&pblancNo=2026000531",
-   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "경기도 시흥시 거모동, 군자동 일원 시흥거모 공공주택지구 내 S-1블록",
-   "total_units_text": "300세대",
-   "total_units": 300,
-   "contract_period": "2027-02-01 ~ 2027-02-03",
-   "homepage": "https://apply.lh.or.kr/",
-   "move_in": "2029.06",
-   "schedule": [
-    {
-     "label": "1순위",
-     "dates": [
-      "2026-11-02~2026-11-16",
-      "2026-11-02~2026-11-16",
-      "2026-11-02~2026-11-16"
-     ]
-    },
-    {
-     "label": "2순위",
-     "dates": [
-      "2026-11-17",
-      "2026-11-17",
-      "2026-11-17"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "059.9000A",
-     "area": 78.7184,
-     "general": 3,
-     "special": 10,
-     "total": 13,
-     "price": 41110,
-     "price_per_pyeong": 2269
-    },
-    {
-     "type": "059.8000B",
-     "area": 78.587,
-     "general": 5,
-     "special": 15,
-     "total": 20,
-     "price": 41042,
-     "price_per_pyeong": 2269
-    },
-    {
-     "type": "084.8900A",
-     "area": 111.5594,
-     "general": 19,
-     "special": 53,
-     "total": 72,
-     "price": 57026,
-     "price_per_pyeong": 2221
-    }
-   ],
-   "prices": {
-    "059.9000A": 41110,
-    "059.8000B": 41042,
-    "084.8900A": 57026
-   },
-   "price_min": 41042,
-   "price_max": 57026,
-   "hogangnono_id": "f6L16",
-   "hogangnono_name": "시흥거모S-1블록",
-   "lat": 37.3506091,
-   "lon": 126.782892,
-   "score": 30,
-   "tags": [
-    "수도권",
-    "공공분양"
-   ],
-   "status": "closed"
-  },
   {
    "pblancNo": "2026910285",
    "houseManageNo": "2026910285",
@@ -14572,6 +14483,372 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026000652",
+   "houseManageNo": "2026000652",
+   "houseSecd": "",
+   "region": "서울",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "서대문포레스트힐 중앙하이츠",
+   "builder": "씨에이이앤씨 주식회사",
+   "phone": "1899-6730",
+   "notice_date": "2026-12-24",
+   "apply_period": "2027-01-04 ~ 2027-01-07",
+   "announce_date": "2027-01-13",
+   "apply_start": "2027-01-04",
+   "apply_end": "2027-01-07",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000652&pblancNo=2026000652",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 서대문구 홍은동 322-1 일원",
+   "total_units_text": "77세대",
+   "total_units": 77,
+   "contract_period": "2027-01-25 ~ 2027-01-27",
+   "homepage": "https://www.서대문포레스트힐중앙하이츠.com",
+   "move_in": "2029.05",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2027-01-04",
+      "2027-01-04"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2027-01-05",
+      "2027-01-06"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-07",
+      "2027-01-07"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "036.8514G",
+     "area": 46.7026,
+     "general": 2,
+     "special": 0,
+     "total": 2,
+     "price": 53900,
+     "price_per_pyeong": 4835
+    },
+    {
+     "type": "059.9569A",
+     "area": 75.2933,
+     "general": 12,
+     "special": 16,
+     "total": 28,
+     "price": 99600,
+     "price_per_pyeong": 5492
+    },
+    {
+     "type": "061.3222B",
+     "area": 76.6617,
+     "general": 3,
+     "special": 5,
+     "total": 8,
+     "price": 94500,
+     "price_per_pyeong": 5094
+    },
+    {
+     "type": "073.0879C",
+     "area": 91.2233,
+     "general": 2,
+     "special": 1,
+     "total": 3,
+     "price": 115600,
+     "price_per_pyeong": 5229
+    },
+    {
+     "type": "073.0211D",
+     "area": 90.9406,
+     "general": 2,
+     "special": 3,
+     "total": 5,
+     "price": 112200,
+     "price_per_pyeong": 5080
+    },
+    {
+     "type": "073.1482H",
+     "area": 91.0863,
+     "general": 2,
+     "special": 1,
+     "total": 3,
+     "price": 117100,
+     "price_per_pyeong": 5292
+    },
+    {
+     "type": "073.0879P",
+     "area": 91.2233,
+     "general": 2,
+     "special": 0,
+     "total": 2,
+     "price": 135400,
+     "price_per_pyeong": 6124
+    },
+    {
+     "type": "079.0764F",
+     "area": 98.2581,
+     "general": 3,
+     "special": 4,
+     "total": 7,
+     "price": 115100,
+     "price_per_pyeong": 4812
+    },
+    {
+     "type": "079.0764P",
+     "area": 98.2581,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 138700,
+     "price_per_pyeong": 5798
+    },
+    {
+     "type": "084.9768E",
+     "area": 105.2847,
+     "general": 4,
+     "special": 12,
+     "total": 16,
+     "price": 129700,
+     "price_per_pyeong": 5046
+    },
+    {
+     "type": "084.9768P",
+     "area": 105.2847,
+     "general": 2,
+     "special": 0,
+     "total": 2,
+     "price": 156200,
+     "price_per_pyeong": 6077
+    }
+   ],
+   "prices": {
+    "036.8514G": 53900,
+    "059.9569A": 99600,
+    "061.3222B": 94500,
+    "073.0879C": 115600,
+    "073.0211D": 112200,
+    "073.1482H": 117100,
+    "073.0879P": 135400,
+    "079.0764F": 115100,
+    "079.0764P": 138700,
+    "084.9768E": 129700,
+    "084.9768P": 156200
+   },
+   "price_min": 53900,
+   "price_max": 156200,
+   "hogangnono_id": "gWS84",
+   "hogangnono_name": "서대문포레스트힐중앙하이츠",
+   "lat": 37.5855424,
+   "lon": 126.9268657,
+   "score": 30,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000608",
+   "houseManageNo": "2026000608",
+   "houseSecd": "",
+   "region": "서울",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "디에이치 반포124",
+   "builder": "현대건설(주)",
+   "phone": "02-6677-6080",
+   "notice_date": "2026-12-24",
+   "apply_period": "2027-01-04 ~ 2027-01-07",
+   "announce_date": "2027-01-13",
+   "apply_start": "2027-01-04",
+   "apply_end": "2027-01-07",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000608&pblancNo=2026000608",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 서초구 반포동 810번지 일대",
+   "total_units_text": "1801세대",
+   "total_units": 1801,
+   "contract_period": "2027-01-30 ~ 2027-02-13",
+   "homepage": "https://the-h-banpo124.com",
+   "move_in": "2027.12",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2027-01-04",
+      "2027-01-04"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2027-01-05",
+      "2027-01-06"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-07",
+      "2027-01-07"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.9800A",
+     "area": 81.41,
+     "general": 55,
+     "special": 70,
+     "total": 125,
+     "price": 244760,
+     "price_per_pyeong": 13490
+    },
+    {
+     "type": "059.9900B",
+     "area": 81.34,
+     "general": 68,
+     "special": 86,
+     "total": 154,
+     "price": 245780,
+     "price_per_pyeong": 13544
+    },
+    {
+     "type": "080.7200A",
+     "area": 107.97,
+     "general": 3,
+     "special": 2,
+     "total": 5,
+     "price": 321360,
+     "price_per_pyeong": 13161
+    },
+    {
+     "type": "080.6200B",
+     "area": 108.39,
+     "general": 9,
+     "special": 9,
+     "total": 18,
+     "price": 319330,
+     "price_per_pyeong": 13094
+    },
+    {
+     "type": "084.9800A",
+     "area": 113.07,
+     "general": 231,
+     "special": 281,
+     "total": 512,
+     "price": 346790,
+     "price_per_pyeong": 13490
+    },
+    {
+     "type": "084.9900B",
+     "area": 114.5,
+     "general": 368,
+     "special": 453,
+     "total": 821,
+     "price": 347710,
+     "price_per_pyeong": 13525
+    },
+    {
+     "type": "084.9600C",
+     "area": 114.18,
+     "general": 13,
+     "special": 12,
+     "total": 25,
+     "price": 345020,
+     "price_per_pyeong": 13425
+    },
+    {
+     "type": "099.9800A",
+     "area": 133.33,
+     "general": 71,
+     "special": 10,
+     "total": 81,
+     "price": 400900,
+     "price_per_pyeong": 13256
+    },
+    {
+     "type": "114.9200A",
+     "area": 152.14,
+     "general": 8,
+     "special": 0,
+     "total": 8,
+     "price": 429870,
+     "price_per_pyeong": 12366
+    },
+    {
+     "type": "114.9700B",
+     "area": 154.7,
+     "general": 26,
+     "special": 5,
+     "total": 31,
+     "price": 453460,
+     "price_per_pyeong": 13039
+    },
+    {
+     "type": "114.9800C",
+     "area": 153.86,
+     "general": 4,
+     "special": 0,
+     "total": 4,
+     "price": 423110,
+     "price_per_pyeong": 12165
+    },
+    {
+     "type": "130.9600A",
+     "area": 173.86,
+     "general": 10,
+     "special": 2,
+     "total": 12,
+     "price": 480780,
+     "price_per_pyeong": 12136
+    },
+    {
+     "type": "130.8900C",
+     "area": 173.83,
+     "general": 5,
+     "special": 0,
+     "total": 5,
+     "price": 472820,
+     "price_per_pyeong": 11942
+    }
+   ],
+   "prices": {
+    "059.9800A": 244760,
+    "059.9900B": 245780,
+    "080.7200A": 321360,
+    "080.6200B": 319330,
+    "084.9800A": 346790,
+    "084.9900B": 347710,
+    "084.9600C": 345020,
+    "099.9800A": 400900,
+    "114.9200A": 429870,
+    "114.9700B": 453460,
+    "114.9800C": 423110,
+    "130.9600A": 480780,
+    "130.8900C": 472820
+   },
+   "price_min": 244760,
+   "price_max": 480780,
+   "hogangnono_id": "f9G07",
+   "hogangnono_name": "디에이치반포124",
+   "lat": 37.5032888,
+   "lon": 126.987443,
+   "score": 30,
+   "tags": [
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026000651",
    "houseManageNo": "2026000651",
    "houseSecd": "",
@@ -14665,6 +14942,97 @@
    "tags": [
     "수도권"
    ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000534",
+   "houseManageNo": "2026000534",
+   "houseSecd": "",
+   "region": "충남",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "천안역 파크드림 리센트",
+   "builder": "에이치에스화성(주)",
+   "phone": "1533-3015",
+   "notice_date": "2026-12-24",
+   "apply_period": "2027-01-18 ~ 2027-01-20",
+   "announce_date": "2027-01-26",
+   "apply_start": "2027-01-18",
+   "apply_end": "2027-01-20",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000534&pblancNo=2026000534",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "충청남도 천안시 서북구 성정동 212-1번지 일원",
+   "total_units_text": "267세대",
+   "total_units": 267,
+   "contract_period": "2027-02-11 ~ 2027-02-13",
+   "homepage": "https://www.licent-parkdream.com/",
+   "move_in": "2028.11",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2027-01-18",
+      "2027-01-18"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2027-01-19",
+      "2027-01-19"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-20",
+      "2027-01-20"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "084.9840A",
+     "area": 120.257,
+     "general": 75,
+     "special": 79,
+     "total": 154,
+     "price": 59000,
+     "price_per_pyeong": 2295
+    },
+    {
+     "type": "084.9950B",
+     "area": 120.273,
+     "general": 28,
+     "special": 42,
+     "total": 70,
+     "price": 59000,
+     "price_per_pyeong": 2295
+    },
+    {
+     "type": "084.7610C",
+     "area": 119.942,
+     "general": 19,
+     "special": 24,
+     "total": 43,
+     "price": 60000,
+     "price_per_pyeong": 2340
+    }
+   ],
+   "prices": {
+    "084.9840A": 59000,
+    "084.9950B": 59000,
+    "084.7610C": 60000
+   },
+   "price_min": 59000,
+   "price_max": 60000,
+   "hogangnono_id": "gNH12",
+   "hogangnono_name": "천안역파크드림리센트",
+   "lat": 36.8095436,
+   "lon": 127.1408531,
+   "score": 0,
+   "tags": [],
    "status": "upcoming"
   }
  ]
