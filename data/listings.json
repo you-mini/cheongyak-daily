@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-27 09:59 KST",
+ "updated_at": "2026-12-28 01:32 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 155,
+ "count": 157,
  "items": [
   {
    "pblancNo": "2026000533",
@@ -12278,6 +12278,57 @@
    "status": "upcoming"
   },
   {
+   "pblancNo": "2026910322",
+   "houseManageNo": "2026910322",
+   "houseSecd": "04",
+   "region": "서울",
+   "supply_kind": "무순위(사후)",
+   "name": "청계 노르웨이숲(15차)",
+   "builder": "황학동청계지역주택조합",
+   "notice_date": "2026-12-28",
+   "apply_period": "2027-01-04 ~ 2027-01-05",
+   "announce_date": "2027-01-08",
+   "phone": "",
+   "apply_start": "2027-01-04",
+   "apply_end": "2027-01-05",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910322&pblancNo=2026910322&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "서울특별시 중구 황학동 1756번지 일원",
+   "total_units_text": "10세대",
+   "total_units": 10,
+   "contract_period": "2027-01-14 ~ 2027-01-17",
+   "homepage": "",
+   "move_in": "2028.07",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2027-01-04 ~ 2027-01-05"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "039.6950",
+     "total": 10
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "fc355",
+   "hogangnono_name": "청계노르웨이숲",
+   "lat": 37.5695442031126,
+   "lon": 127.020416132858,
+   "score": 60,
+   "tags": [
+    "무순위·잔여세대",
+    "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
    "pblancNo": "2026000652",
    "houseManageNo": "2026000652",
    "houseSecd": "",
@@ -12736,6 +12787,56 @@
    "score": 30,
    "tags": [
     "수도권"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026910329",
+   "houseManageNo": "2026910329",
+   "houseSecd": "04",
+   "region": "경북",
+   "supply_kind": "무순위(사후)",
+   "name": "구미 파크원 데시앙",
+   "builder": "지엠파크 주식회사",
+   "notice_date": "2026-12-28",
+   "apply_period": "2027-01-04 ~ 2027-01-04",
+   "announce_date": "2027-01-07",
+   "phone": "",
+   "apply_start": "2027-01-04",
+   "apply_end": "2027-01-04",
+   "category": "remainder",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910329&pblancNo=2026910329&houseSecd=04",
+   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경상북도 구미시 도량동 산40-4번지 일원",
+   "total_units_text": "217세대",
+   "total_units": 217,
+   "contract_period": "2027-01-14 ~ 2027-01-14",
+   "homepage": "",
+   "move_in": "2030.02",
+   "schedule": [
+    {
+     "label": "청약접수",
+     "dates": [
+      "2027-01-04 ~ 2027-01-04"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "098.9841A",
+     "total": 217
+    }
+   ],
+   "prices": {},
+   "price_min": null,
+   "price_max": null,
+   "hogangnono_id": "gQX23",
+   "hogangnono_name": "구미파크원데시앙1단지",
+   "lat": 36.1485140558301,
+   "lon": 128.329562809935,
+   "score": 30,
+   "tags": [
+    "무순위·잔여세대"
    ],
    "status": "upcoming"
   },
