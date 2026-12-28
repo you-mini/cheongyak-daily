@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28 01:32 KST",
+ "updated_at": "2026-12-28 10:27 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 157,
+ "count": 156,
  "items": [
   {
    "pblancNo": "2026000533",
@@ -139,76 +139,6 @@
    "tags": [
     "수도권",
     "공공분양"
-   ],
-   "status": "closed"
-  },
-  {
-   "pblancNo": "2026940252",
-   "houseManageNo": "2026940252",
-   "houseSecd": "11",
-   "region": "서울",
-   "supply_kind": "임의공급",
-   "name": "신월동 한양립스(3차)",
-   "builder": "덕화주택가로주택정비사업조합",
-   "notice_date": "2026-11-09",
-   "apply_period": "2026-11-11 ~ 2026-11-12",
-   "announce_date": "2026-11-17",
-   "phone": "",
-   "apply_start": "2026-11-11",
-   "apply_end": "2026-11-12",
-   "category": "remainder",
-   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940252&pblancNo=2026940252&houseSecd=11",
-   "apply_url": "https://www.applyhome.co.kr/ap/apr/reqst/selectSubscrtReqstAptMainView.do",
-   "address": "서울특별시 양천구 신월동 118-14외 2필지 일대",
-   "total_units_text": "5세대",
-   "total_units": 5,
-   "contract_period": "2026-11-20 ~ 2026-11-22",
-   "homepage": "",
-   "move_in": "2026.12",
-   "schedule": [
-    {
-     "label": "청약접수",
-     "dates": [
-      "2026-11-11 ~ 2026-11-12"
-     ]
-    }
-   ],
-   "units": [
-    {
-     "type": "045.8300",
-     "price": 45480,
-     "total": 2,
-     "price_per_pyeong": 3281
-    },
-    {
-     "type": "053.8100A",
-     "price": 52500,
-     "total": 1,
-     "price_per_pyeong": 3225
-    },
-    {
-     "type": "053.7200B",
-     "price": 51800,
-     "total": 2,
-     "price_per_pyeong": 3188
-    }
-   ],
-   "prices": {
-    "045.8300": 45480,
-    "053.8100A": 52500,
-    "053.7200B": 51800
-   },
-   "price_min": 45480,
-   "price_max": 52500,
-   "hogangnono_id": "gyxb8",
-   "hogangnono_name": "한양LEEPS",
-   "lat": 37.5314752,
-   "lon": 126.8362391,
-   "score": 65,
-   "tags": [
-    "무순위·잔여세대",
-    "수도권",
-    "소량 공급"
    ],
    "status": "closed"
   },
@@ -11018,7 +10948,7 @@
     "최초 분양가 재공급",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910327",
@@ -11077,7 +11007,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910326",
@@ -11128,7 +11058,7 @@
     "무순위·잔여세대",
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910325",
@@ -11179,7 +11109,7 @@
     "무순위·잔여세대",
     "소량 공급"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910330",
@@ -11229,7 +11159,7 @@
    "tags": [
     "무순위·잔여세대"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000648",
@@ -11318,7 +11248,7 @@
     "수도권",
     "공공분양"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000642",
@@ -11391,7 +11321,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000628",
@@ -11504,7 +11434,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000616",
@@ -11597,7 +11527,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000620",
@@ -11678,7 +11608,7 @@
    "lon": 128.9897665,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000623",
@@ -11769,7 +11699,7 @@
    "lon": 127.3460727,
    "score": 10,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000641",
@@ -11890,7 +11820,7 @@
    "lon": 128.0432344,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026000569",
@@ -12001,7 +11931,7 @@
    "lon": 127.4324311,
    "score": 0,
    "tags": [],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026930054",
