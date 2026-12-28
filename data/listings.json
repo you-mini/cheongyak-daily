@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-28 10:27 KST",
+ "updated_at": "2026-12-29 05:17 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
- "count": 156,
+ "count": 157,
  "items": [
   {
    "pblancNo": "2026000533",
@@ -12767,6 +12767,159 @@
    "score": 30,
    "tags": [
     "무순위·잔여세대"
+   ],
+   "status": "upcoming"
+  },
+  {
+   "pblancNo": "2026000636",
+   "houseManageNo": "2026000636",
+   "houseSecd": "",
+   "region": "경기",
+   "house_kind": "민영",
+   "sale_kind": "분양주택",
+   "name": "진위역 서희스타힐스 더 파크뷰(조합원 취소분)",
+   "builder": "(주)서희건설",
+   "phone": "1800-6366",
+   "notice_date": "2026-12-28",
+   "apply_period": "2027-01-07 ~ 2027-01-11",
+   "announce_date": "2027-01-18",
+   "apply_start": "2027-01-07",
+   "apply_end": "2027-01-11",
+   "category": "apt",
+   "detail_url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000636&pblancNo=2026000636",
+   "apply_url": "https://www.applyhome.co.kr/ap/aph/reqst/selectSubscrtReqstAptMainView.do",
+   "address": "경기도 평택시 진위면 갈곶리 239-60번지 일원",
+   "total_units_text": "52세대",
+   "total_units": 52,
+   "contract_period": "2027-02-04 ~ 2027-02-06",
+   "homepage": "https://starhills-jinwi.com",
+   "move_in": "2027.02",
+   "schedule": [
+    {
+     "label": "특별공급",
+     "dates": [
+      "2027-01-07",
+      "2027-01-07"
+     ]
+    },
+    {
+     "label": "1순위",
+     "dates": [
+      "2027-01-08",
+      "2027-01-08"
+     ]
+    },
+    {
+     "label": "2순위",
+     "dates": [
+      "2027-01-11",
+      "2027-01-11"
+     ]
+    }
+   ],
+   "units": [
+    {
+     "type": "059.7537A",
+     "area": 79.3049,
+     "general": 4,
+     "special": 5,
+     "total": 9,
+     "price": 49400,
+     "price_per_pyeong": 2733
+    },
+    {
+     "type": "059.7718B",
+     "area": 79.1417,
+     "general": 4,
+     "special": 6,
+     "total": 10,
+     "price": 49300,
+     "price_per_pyeong": 2727
+    },
+    {
+     "type": "071.7849A",
+     "area": 94.142,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 53100,
+     "price_per_pyeong": 2445
+    },
+    {
+     "type": "071.7007B",
+     "area": 93.8458,
+     "general": 6,
+     "special": 8,
+     "total": 14,
+     "price": 58500,
+     "price_per_pyeong": 2697
+    },
+    {
+     "type": "071.8200C",
+     "area": 94.1507,
+     "general": 2,
+     "special": 0,
+     "total": 2,
+     "price": 58600,
+     "price_per_pyeong": 2697
+    },
+    {
+     "type": "071.4998D",
+     "area": 94.6473,
+     "general": 3,
+     "special": 0,
+     "total": 3,
+     "price": 57800,
+     "price_per_pyeong": 2672
+    },
+    {
+     "type": "084.8277A",
+     "area": 110.3695,
+     "general": 3,
+     "special": 1,
+     "total": 4,
+     "price": 64100,
+     "price_per_pyeong": 2498
+    },
+    {
+     "type": "084.7233B",
+     "area": 110.2712,
+     "general": 3,
+     "special": 5,
+     "total": 8,
+     "price": 66000,
+     "price_per_pyeong": 2575
+    },
+    {
+     "type": "084.7927C",
+     "area": 111.2038,
+     "general": 1,
+     "special": 0,
+     "total": 1,
+     "price": 62700,
+     "price_per_pyeong": 2444
+    }
+   ],
+   "prices": {
+    "059.7537A": 49400,
+    "059.7718B": 49300,
+    "071.7849A": 53100,
+    "071.7007B": 58500,
+    "071.8200C": 58600,
+    "071.4998D": 57800,
+    "084.8277A": 64100,
+    "084.7233B": 66000,
+    "084.7927C": 62700
+   },
+   "price_min": 49300,
+   "price_max": 66000,
+   "hogangnono_id": "gnN42",
+   "hogangnono_name": "진위역서희스타힐스더파크뷰",
+   "lat": 37.1258328,
+   "lon": 127.067777,
+   "score": 20,
+   "tags": [
+    "수도권"
    ],
    "status": "upcoming"
   },
