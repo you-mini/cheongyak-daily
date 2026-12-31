@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31 05:24 KST",
+ "updated_at": "2026-12-31 10:49 KST",
  "source": "한국부동산원 청약홈 (applyhome.co.kr)",
  "count": 157,
  "items": [
@@ -10901,7 +10901,7 @@
     "수도권",
     "공공분양"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000642",
@@ -10974,7 +10974,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000628",
@@ -11087,7 +11087,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000616",
@@ -11180,7 +11180,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000620",
@@ -11261,7 +11261,7 @@
    "lon": 128.9897665,
    "score": 10,
    "tags": [],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000623",
@@ -11352,7 +11352,7 @@
    "lon": 127.3460727,
    "score": 10,
    "tags": [],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000641",
@@ -11473,7 +11473,7 @@
    "lon": 128.0432344,
    "score": 0,
    "tags": [],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026000569",
@@ -11660,7 +11660,7 @@
     "수도권",
     "소량 공급"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "pblancNo": "2026950104",
@@ -11858,7 +11858,7 @@
    "tags": [
     "수도권"
    ],
-   "status": "upcoming"
+   "status": "open"
   },
   {
    "pblancNo": "2026910322",
